@@ -1,0 +1,1806 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Consent Mode v2: default snippet, must run before the Google tag loads -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+
+  // Deny by default until the visitor makes a choice in our cookie banner.
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied'
+  });
+
+  // Returning visitor who already granted consent: restore it before any hits fire.
+  if (localStorage.getItem('programerat_consent') === 'granted') {
+    gtag('consent', 'update', {
+      'ad_storage': 'granted',
+      'ad_user_data': 'granted',
+      'ad_personalization': 'granted',
+      'analytics_storage': 'granted'
+    });
+  }
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z4RLS6QP2C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z4RLS6QP2C');
+</script>
+<title>Çmimet për Website në Kosovë | Programerat</title>
+<meta name="description" content="Paketa transparente për krijim website, dyqan online dhe mirëmbajtje mujore, me çmime fikse nga €249.">
+<link rel="canonical" href="https://programerat.com/cmimet.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Programerat">
+<meta property="og:url" content="https://programerat.com/cmimet.html">
+<meta property="og:title" content="Çmimet për Website në Kosovë | Programerat">
+<meta property="og:description" content="Paketa transparente për krijim website, dyqan online dhe mirëmbajtje mujore, me çmime fikse nga €249.">
+<meta property="og:image" content="https://programerat.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="sq_XK">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Çmimet për Website në Kosovë | Programerat">
+<meta name="twitter:description" content="Paketa transparente për krijim website, dyqan online dhe mirëmbajtje mujore, me çmime fikse nga €249.">
+<meta name="twitter:image" content="https://programerat.com/assets/og-image.png">
+
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-black-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-black-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-black-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-black-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://programerat.com/#business",
+  "name": "Programerat",
+  "url": "https://programerat.com/",
+  "logo": "https://programerat.com/assets/logo.png",
+  "image": "https://programerat.com/assets/logo.png",
+  "email": "kontakt@programerat.com",
+  "telephone": "+38343844023",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Prizren",
+    "addressCountry": "XK"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Kosovo"
+  },
+  "description": "Programerat krijon website dhe dyqane online me pagesë të vetme, çmime fikse, për bizneset e Kosovës.",
+  "knowsLanguage": ["sq", "en"]
+}
+</script>
+<style>
+  :root{
+    --bg: #090b11;
+    --bg-rgb: 9,11,17;
+    --bg-alt: #0d1018;
+    --panel: #12151f;
+    --panel-2: #161a26;
+    --line: rgba(255,255,255,0.09);
+    --line-strong: rgba(255,255,255,0.16);
+    --text: #f2f4f8;
+    --text-dim: #9aa3b8;
+    --text-faint: #626b81;
+    --blue-dark: #1c3fd1;
+    --blue-mid: #4f7bf5;
+    --blue-mid-rgb: 79,123,245;
+    --blue-light: #7ec8fb;
+    --blue-light-rgb: 126,200,251;
+    /* surface-tint overlay — white lifts a dark surface (dark mode); the same
+       overlay must be a dark tint to lift a light surface, so this flips per-theme
+       instead of being hardcoded white at every "lighten the panel a touch" site */
+    --sheen-rgb: 255,255,255;
+    --glow: rgba(var(--blue-mid-rgb),0.35);
+    --radius: 14px;
+    --display: 'Instrument Sans', sans-serif;
+    --body: 'Manrope', sans-serif;
+    color-scheme: dark;
+  }
+
+  /* light mode — same instrument system, surfaces flipped: paper instead of
+     panel-on-void. blue-light darkens from pale sky to deep ink so it still
+     reads as text/accent on white (the pale value was dark-surface-only contrast). */
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg: #f4f6fb;
+      --bg-rgb: 244,246,251;
+      --bg-alt: #ecf0f7;
+      --panel: #ffffff;
+      --panel-2: #f7f9fd;
+      --line: rgba(15,23,42,0.08);
+      --line-strong: rgba(15,23,42,0.15);
+      --text: #10131c;
+      --text-dim: #4d5568;
+      --text-faint: #838ca0;
+      --blue-dark: #1c3fd1;
+      --blue-mid: #3b63e0;
+      --blue-mid-rgb: 59,99,224;
+      --blue-light: #1a4fc4;
+      --blue-light-rgb: 26,79,196;
+      --sheen-rgb: 15,23,42;
+      --glow: rgba(59,99,224,0.28);
+      color-scheme: light;
+    }
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+  [x-cloak]{ display:none !important; }
+  html{ scroll-behavior: smooth; }
+  body{
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::before{
+    content:"";
+    position: fixed;
+    inset:0;
+    background-image:
+      radial-gradient(circle at 15% 8%, rgba(var(--blue-mid-rgb),0.12), transparent 40%),
+      radial-gradient(circle at 85% 15%, rgba(var(--blue-light-rgb),0.09), transparent 45%),
+      radial-gradient(rgba(var(--sheen-rgb),0.05) 1px, transparent 1.2px);
+    background-size: auto, auto, 64px 64px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 0%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 0%, transparent 75%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ list-style:none; }
+  section{ position:relative; z-index:1; }
+
+  .wrap{
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  ::selection{ background: var(--blue-mid); color:#fff; }
+
+  /* ---------- reveal on scroll ---------- */
+  .reveal{ opacity:0; transform: translateY(28px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in-view{ opacity:1; transform: translateY(0); }
+  .reveal-1{ transition-delay: .05s; }
+  .reveal-2{ transition-delay: .14s; }
+  .reveal-3{ transition-delay: .23s; }
+  .reveal-4{ transition-delay: .32s; }
+
+  /* ---------- nav ---------- */
+  header{
+    position: sticky; top:0; z-index: 50;
+    background: rgba(var(--bg-rgb),0.78);
+    backdrop-filter: blur(14px) saturate(140%);
+    border-bottom: 1px solid var(--line);
+    transition: background .35s ease, border-color .35s ease, box-shadow .35s ease;
+  }
+  /* header gains weight once content sits behind it — a focus, not a static shell */
+  header.scrolled{
+    background: rgba(var(--bg-rgb),0.93);
+    border-bottom-color: var(--line-strong);
+    box-shadow: 0 12px 30px -16px rgba(0,0,0,0.55);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 16px 32px 22px;
+    max-width: 1180px; margin:0 auto;
+    transition: padding .35s ease;
+  }
+  header.scrolled .nav{ padding: 12px 32px 18px; }
+  .brand{ display:flex; align-items:center; gap:10px; font-family: var(--display); font-weight:700; font-size: 17px; letter-spacing:0.01em; }
+  .brand img{ width:30px; height:30px; transform-origin:center; transition: transform .25s cubic-bezier(.4,0,1,1); }
+  .brand:hover img{ animation: needleSettle .32s cubic-bezier(.34,1.56,.64,1) forwards; }
+  @keyframes needleSettle{
+    0%{ transform: rotate(0deg) scale(1); }
+    55%{ transform: rotate(-11deg) scale(1.08); }
+    100%{ transform: rotate(-8deg) scale(1.06); }
+  }
+
+  /* nav-links + the coordinate indicator: one shared marker that tracks hover,
+     or the section currently in view, instead of a per-link underline */
+  .nav-links{ display:flex; align-items:center; gap:28px; position:relative; }
+  .nav-links a{
+    font-size: 14px; color: var(--text-dim); font-weight:600; letter-spacing:0.01em;
+    transition: color .2s;
+    position:relative;
+  }
+  .nav-links a:hover, .nav-links a.active{ color: var(--text); }
+  /* sight-line indicator: a tick + tabular bearing readout, echoing .hero-bg .coord.
+     Scroll-driven moves use a spring (instrument locking onto a target); hover moves
+     use a calm ease-out — the asymmetry is deliberate, not an oversight. */
+  .nav-indicator{
+    position:absolute; bottom:-24px; left:0; width:0;
+    opacity:0;
+    transform: translateX(0);
+    transition: transform .26s cubic-bezier(.34,1.56,.64,1), width .26s cubic-bezier(.34,1.56,.64,1), opacity .25s ease;
+    pointer-events:none;
+  }
+  .nav-indicator.visible{ opacity:1; }
+  .nav-indicator.hovering{
+    transition: transform .18s cubic-bezier(.2,.7,.2,1), width .18s cubic-bezier(.2,.7,.2,1), opacity .18s ease;
+  }
+  .nav-tick{
+    display:block; width:1px; height:8px; margin:0 auto;
+    background: linear-gradient(180deg, var(--blue-light), transparent);
+  }
+  .nav-idx{ display:none; }
+
+  .nav-right{ display:flex; align-items:center; gap:22px; }
+
+  .lang-toggle{
+    position:relative; display:flex; border:1px solid var(--line-strong); border-radius:100px; overflow:hidden; font-family: var(--display);
+  }
+  .lang-toggle .lt-slide{
+    position:absolute; top:2px; left:2px; bottom:2px; width:calc(33.333% - 2px);
+    background: var(--blue-mid); border-radius:100px; z-index:0;
+    transition: transform .22s cubic-bezier(.34,1.56,.64,1);
+  }
+  .lang-toggle.is-en .lt-slide{ transform: translateX(100%); }
+  .lang-toggle.is-de .lt-slide{ transform: translateX(200%); }
+  .lang-toggle button{
+    position:relative; z-index:1;
+    padding: 5px 10px; font-size:15px; line-height:1; font-weight:600; background:transparent; border:none; color: var(--text-faint); cursor:pointer; letter-spacing:0.04em;
+    filter: grayscale(0.6) opacity(0.6);
+    transition: filter .2s;
+  }
+  .lang-toggle button.active{ filter:none; }
+
+  /* "Benchmark" button system — a click plants a survey mark, not just fires an action.
+     Primary buttons borrow the hero's reg-mark crosshair + grow a measurement tick on
+     hover; every button gets a mechanical press (linear, no easing) distinct from its
+     eased hover/release — the asymmetry is what makes the click read as physical. */
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    font-family: var(--body); font-weight:700; font-size:14px; letter-spacing:0.015em;
+    padding: 12px 22px; border-radius: 10px; border:1px solid transparent;
+    cursor:pointer; position:relative;
+    transition: transform .2s cubic-bezier(.34,1.56,.64,1), box-shadow .2s ease, background .2s ease, border-color .2s ease;
+    white-space: nowrap;
+  }
+  .btn:active{ transition: transform .08s linear; transform: scale(0.97); }
+  .btn:focus-visible{
+    outline: none;
+    box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px rgba(var(--blue-light-rgb),0.65);
+  }
+
+  /* layered like the agreement-doc's paper — a top sheen (light source), the
+     established blue glow (ambient), and a dark contact shadow underneath that
+     grounds it, so lift on hover reads as the button leaving a surface, not just
+     an opacity/shadow-size tween */
+  .btn-primary{
+    background:
+      linear-gradient(rgba(255,255,255,0.08), transparent 40%),
+      linear-gradient(135deg, var(--blue-mid), var(--blue-dark));
+    color:#fff;
+    box-shadow:
+      0 1px 0 rgba(255,255,255,0.16) inset,
+      0 8px 24px -8px var(--glow),
+      0 2px 5px -2px rgba(3,5,14,0.55);
+  }
+  .btn-primary::before{
+    content:""; position:absolute; top:-4px; left:-4px; width:9px; height:9px;
+    background-image:
+      linear-gradient(var(--blue-light), var(--blue-light)),
+      linear-gradient(var(--blue-light), var(--blue-light));
+    background-repeat:no-repeat;
+    background-size: 1px 9px, 9px 1px;
+    background-position: 4px 0, 0 4px;
+    opacity:0; transition: opacity .2s ease; pointer-events:none;
+  }
+  .btn-primary::after{
+    content:""; position:absolute; top:50%; right:12px; width:3px; height:1px;
+    background: rgba(255,255,255,.85); transform: translateY(-50%);
+    transition: width .18s cubic-bezier(.2,.7,.2,1); pointer-events:none;
+  }
+  .btn-primary:hover{
+    transition: transform .16s cubic-bezier(.2,.7,.2,1), box-shadow .16s cubic-bezier(.2,.7,.2,1);
+    transform: translateY(-2px);
+    box-shadow:
+      0 1px 0 rgba(255,255,255,0.22) inset,
+      0 16px 32px -10px var(--glow),
+      0 8px 16px -6px rgba(3,5,14,0.6);
+  }
+  .btn-primary:hover::before{ opacity:.55; }
+  .btn-primary:hover::after{ width:9px; }
+  .btn-primary:active{
+    transition: transform .08s linear, box-shadow .08s linear;
+    transform: translateY(-2px) scale(0.97);
+    box-shadow:
+      0 1px 0 rgba(255,255,255,0.12) inset,
+      0 6px 14px -6px var(--glow),
+      0 2px 6px -3px rgba(3,5,14,0.5);
+  }
+
+  /* ghost carries the mosaic's dot instead of the primary's crosshair — same
+     family of marks, mirrored to the opposite corner, so the two button types
+     read as siblings rather than "filled" vs "filled minus fill" */
+  .btn-ghost{
+    background: transparent; border-color: var(--line-strong); color: var(--text);
+  }
+  .btn-ghost::before{
+    content:""; position:absolute; top:7px; right:9px; width:3px; height:3px; border-radius:1px;
+    background: var(--text-faint); opacity:.55;
+    transition: opacity .2s ease, background .2s ease, transform .2s cubic-bezier(.34,1.56,.64,1);
+    pointer-events:none;
+  }
+  .btn-ghost:hover{ border-style: dashed; border-color: var(--blue-light); background: rgba(var(--blue-light-rgb),0.06); }
+  .btn-ghost:hover::before{ background: var(--blue-light); opacity:1; transform: scale(1.4); }
+
+  .btn-block{ width:100%; }
+  .btn-sm{ padding:9px 16px; font-size:13px; }
+  .btn-sm.btn-primary::after{ right:10px; }
+  .btn-sm.btn-ghost::before{ top:6px; right:7px; }
+
+  .btn-pulse{ display:inline-flex; align-items:center; gap:3px; }
+  .btn-pulse span{ width:5px; height:5px; border-radius:1px; background:#fff; animation: btnPulse 1.1s ease-in-out infinite; }
+  .btn-pulse span:nth-child(1){ animation-delay:0s; }
+  .btn-pulse span:nth-child(2){ animation-delay:.15s; }
+  .btn-pulse span:nth-child(3){ animation-delay:.3s; }
+  @keyframes btnPulse{ 0%,100%{ opacity:.35; } 50%{ opacity:1; } }
+
+  /* burger reuses the brand's own mosaic cells instead of a generic hamburger —
+     closed = tight 2x2 cluster, open = cells spring apart toward the corners */
+  .burger{ display:none; position:relative; width:26px; height:26px; background:none; border:none; cursor:pointer; padding:0; }
+  .burger .bg-cell{
+    position:absolute; width:8px; height:8px; border-radius:2px; top:50%; left:50%;
+    transition: margin .18s cubic-bezier(.4,0,1,1);
+    animation: pulse 4.5s ease-in-out infinite, vibrate 3.1s ease-in-out infinite;
+    will-change: transform;
+  }
+  .burger .c1{ background:#1e3fd6; margin:-7px 0 0 -7px; --pull:5px; animation-delay:0s, .1s; }
+  .burger .c2{ background:#4f7bf5; margin:-7px 0 0 1px;  --pull:4px; animation-delay:.3s, .4s; }
+  .burger .c3{ background:#7ec8fb; margin:1px 0 0 -7px;  --pull:4px; animation-delay:.6s, .7s; }
+  .burger .c4{ background:#4f7bf5; margin:1px 0 0 1px;   --pull:5px; animation-delay:.9s, 1s; }
+  .burger.open .bg-cell{ transition: margin .32s cubic-bezier(.34,1.56,.64,1); }
+  .burger.open .c1{ margin:-11px 0 0 -11px; }
+  .burger.open .c2{ margin:-11px 0 0 5px; }
+  .burger.open .c3{ margin:5px 0 0 -11px; }
+  .burger.open .c4{ margin:5px 0 0 5px; }
+
+  .mobile-menu{
+    display:none; flex-direction:column; gap:2px; padding: 0 32px; max-height:0; overflow:hidden;
+    border-bottom:1px solid transparent;
+    background: var(--bg-alt);
+    opacity:0; transform: translateY(-8px); pointer-events:none;
+    transition: opacity .3s cubic-bezier(.16,1,.3,1), transform .3s cubic-bezier(.16,1,.3,1),
+                max-height .35s cubic-bezier(.16,1,.3,1), padding .35s cubic-bezier(.16,1,.3,1);
+  }
+  .mobile-menu.open{
+    opacity:1; transform: translateY(0); pointer-events:auto;
+    max-height:440px; padding: 14px 32px 22px; border-bottom-color: var(--line);
+  }
+  .mobile-menu a{
+    display:flex; align-items:center; gap:12px;
+    padding: 12px 0; font-weight:600; color: var(--text-dim); border-bottom:1px solid var(--line); font-size:15px;
+    opacity:0; transform: translateY(-6px) translateX(-4px);
+    transition: opacity .28s cubic-bezier(.4,0,1,1), transform .28s cubic-bezier(.4,0,1,1);
+  }
+  .mobile-menu.open a{
+    opacity:1; transform: translateY(0) translateX(0);
+    transition: opacity .32s cubic-bezier(.34,1.56,.64,1), transform .32s cubic-bezier(.34,1.56,.64,1);
+  }
+  .mm-idx{
+    font-family: var(--display); font-size:11px; font-weight:600; color: var(--text-faint);
+    letter-spacing:.06em; font-variant-numeric: tabular-nums; font-feature-settings:"tnum" 1;
+  }
+  .mobile-menu.open a:nth-child(1){ transition-delay: .04s; }
+  .mobile-menu.open a:nth-child(2){ transition-delay: .09s; }
+  .mobile-menu.open a:nth-child(3){ transition-delay: .14s; }
+  .mobile-menu.open a:nth-child(4){ transition-delay: .19s; }
+  .mobile-menu.open a:nth-child(5){ transition-delay: .24s; }
+  .mobile-menu .mobile-cta{
+    margin-top:16px;
+    opacity:0; transform: translateY(-6px) translateX(-4px);
+    transition: opacity .28s cubic-bezier(.4,0,1,1), transform .28s cubic-bezier(.4,0,1,1);
+  }
+  .mobile-menu.open .mobile-cta{
+    opacity:1; transform: translateY(0) translateX(0);
+    transition: opacity .32s cubic-bezier(.34,1.56,.64,1), transform .32s cubic-bezier(.34,1.56,.64,1);
+    transition-delay: .24s;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{ padding: 100px 0 90px; position:relative; overflow:hidden; }
+  .hero-grid{ display:grid; grid-template-columns: 1.1fr 0.9fr; gap:60px; align-items:center; }
+
+  /* hero backdrop — restrained: one quiet grid, two slow-drifting glows,
+     one corner mark, one coordinate line. Signal, not noise. */
+  .hero-bg{ position:absolute; inset:0; z-index:0; pointer-events:none; overflow:hidden; }
+
+  .hero-bg .grid{
+    position:absolute; inset:-2%;
+    background-image: radial-gradient(rgba(var(--blue-light-rgb),0.14) 1px, transparent 1.2px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse 60% 55% at 36% 42%, #000 30%, transparent 82%);
+    -webkit-mask-image: radial-gradient(ellipse 60% 55% at 36% 42%, #000 30%, transparent 82%);
+  }
+
+  .hero-bg .aurora{ position:absolute; inset:0; filter: blur(100px); }
+  .hero-bg .aurora span{ position:absolute; border-radius:50%; }
+  .hero-bg .aurora span:nth-child(1){
+    width:460px; height:460px; top:-160px; left:-140px;
+    background: radial-gradient(circle, rgba(30,63,214,0.30), transparent 70%);
+    animation: drift1 30s ease-in-out infinite;
+  }
+  .hero-bg .aurora span:nth-child(2){
+    width:420px; height:420px; top:10%; right:-180px;
+    background: radial-gradient(circle, rgba(var(--blue-light-rgb),0.16), transparent 70%);
+    animation: drift2 36s ease-in-out infinite;
+  }
+  @keyframes drift1{ 0%,100%{ transform:translate(0,0); } 50%{ transform:translate(40px,26px); } }
+  @keyframes drift2{ 0%,100%{ transform:translate(0,0); } 50%{ transform:translate(-30px,34px); } }
+
+  .hero-bg .grain{
+    position:absolute; inset:0; opacity:.04; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* viewfinder pair: top-left + bottom-right reg-marks frame the hero diagonally,
+     like a rangefinder taking a fix on the whole section rather than one corner */
+  .hero-bg .reg-mark{ position:absolute; width:13px; height:13px; opacity:.3; top:26px; left:26px; }
+  .hero-bg .reg-mark-2{ top:auto; left:auto; bottom:26px; right:26px; }
+  .hero-bg .reg-mark::before, .hero-bg .reg-mark::after{ content:""; position:absolute; background: var(--blue-light); }
+  .hero-bg .reg-mark::before{ left:50%; top:0; bottom:0; width:1px; transform:translateX(-50%); }
+  .hero-bg .reg-mark::after{ top:50%; left:0; right:0; height:1px; transform:translateY(-50%); }
+
+  @keyframes livePulse{ 0%,100%{ opacity:1; transform:scale(1); } 50%{ opacity:.35; transform:scale(0.7); } }
+
+  .hero-bg .coord{
+    position:absolute; bottom:28px; left:52px;
+    display:flex; align-items:center; gap:9px;
+    font-family: var(--display); font-size:10px; font-weight:500; letter-spacing:.09em;
+    color: rgba(var(--blue-light-rgb),0.38); font-variant-numeric: tabular-nums;
+  }
+  .hero-bg .coord::before{
+    content:""; width:4px; height:4px; border-radius:50%; background: var(--blue-light); box-shadow:0 0 5px var(--blue-light);
+    animation: livePulse 2.4s ease-in-out infinite;
+  }
+
+  /* eyebrow reads as a status readout — bracketed hairline strip — rather than
+     the rounded pill-badge every other site's hero opens with */
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family: var(--display); font-size:11.5px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase;
+    color: var(--blue-light);
+    background: rgba(var(--blue-mid-rgb),0.07);
+    border-top:1px solid rgba(var(--blue-mid-rgb),0.4); border-bottom:1px solid rgba(var(--blue-mid-rgb),0.4);
+    padding: 8px 4px;
+    margin-bottom: 26px;
+  }
+  .eyebrow::before, .eyebrow::after{ content:""; align-self:stretch; width:1px; background: rgba(var(--blue-mid-rgb),0.4); }
+  .eyebrow .dot{ width:6px; height:6px; border-radius:2px; background: var(--blue-light); box-shadow: 0 0 8px var(--blue-light); animation: livePulse 2.4s ease-in-out infinite; }
+
+  h1, .hero-h1{
+    font-family: var(--display); font-weight:700; letter-spacing:-0.01em;
+    font-size: clamp(2.4rem, 4.6vw, 3.6rem);
+    line-height: 1.08;
+    margin-bottom: 24px;
+    position: relative;
+  }
+  h1 .accent{
+    background: linear-gradient(100deg, var(--blue-light), var(--blue-mid) 60%);
+    -webkit-background-clip: text; background-clip:text; color: transparent;
+  }
+
+  /* word-by-word language transition (hero headline) */
+  .hero-h1 .word{ display:inline-block; will-change: transform, opacity; margin-right:0.26em; }
+  .hero-h1 .word.accent{
+    background: linear-gradient(100deg, var(--blue-light), var(--blue-mid) 60%);
+    -webkit-background-clip: text; background-clip:text; color: transparent;
+  }
+  .word-enter{ transition: opacity .38s cubic-bezier(.16,1,.3,1), transform .38s cubic-bezier(.16,1,.3,1); }
+  .word-enter-start{ opacity:0; transform: translateY(12px); }
+  .word-enter-end{ opacity:1; transform: translateY(0); }
+  .word-leave{ transition: opacity .2s cubic-bezier(.6,0,1,1), transform .2s cubic-bezier(.6,0,1,1); position:absolute; }
+  .word-leave-start{ opacity:1; transform: translateY(0); }
+  .word-leave-end{ opacity:0; transform: translateY(-10px); }
+
+  .hero p.lead{ font-size: 18px; color: var(--text-dim); max-width: 540px; margin-bottom: 36px; }
+
+  .hero-ctas{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom: 40px; }
+
+  .trust-chips{ display:flex; flex-wrap:wrap; gap: 10px 22px; }
+  .trust-chips span{ font-size: 13px; color: var(--text-faint); display:flex; align-items:center; gap:8px; }
+  .trust-chips span::before{ content:"◆"; color: var(--blue-mid); font-size:9px; }
+
+  .mosaic{
+    position: relative; width: 380px; height: 380px; margin: 0 auto;
+  }
+  /* idle squares read as inert tiles; a tiny irregular jitter (scaled per-cell by
+     --pull) makes them read as living components rather than a static mouse-driven prop.
+     hover is a separate, deliberate exception: it's not tracking the cursor, it's
+     responding to it — one cell at a time, on request. */
+  .mosaic .cell{
+    position:absolute; width:58px; height:58px; border-radius: 6px;
+    animation: pulse 4.5s ease-in-out infinite, vibrate 3.1s ease-in-out infinite;
+    will-change: transform;
+    transition: transform .22s cubic-bezier(.34,1.56,.64,1), filter .22s ease, box-shadow .22s ease;
+  }
+  .mosaic .cell:hover{
+    animation: none;
+    transform: scale(1.14);
+    filter: brightness(1.55);
+    box-shadow: 0 10px 22px -8px rgba(var(--blue-light-rgb),0.55);
+    z-index:5;
+  }
+  @keyframes pulse{
+    0%,100%{ filter: brightness(1); }
+    50%{ filter: brightness(1.35); }
+  }
+  @keyframes vibrate{
+    0%, 100%{ transform: translate(0,0); }
+    10%{ transform: translate(calc(var(--pull, 6px) * 0.18), calc(var(--pull, 6px) * -0.12)); }
+    22%{ transform: translate(calc(var(--pull, 6px) * -0.14), calc(var(--pull, 6px) * 0.16)); }
+    35%{ transform: translate(calc(var(--pull, 6px) * 0.1), calc(var(--pull, 6px) * 0.1)); }
+    50%{ transform: translate(0,0); }
+    63%{ transform: translate(calc(var(--pull, 6px) * -0.16), calc(var(--pull, 6px) * -0.1)); }
+    78%{ transform: translate(calc(var(--pull, 6px) * 0.12), calc(var(--pull, 6px) * 0.14)); }
+    90%{ transform: translate(calc(var(--pull, 6px) * -0.1), calc(var(--pull, 6px) * 0.08)); }
+  }
+  .mosaic .glow{
+    position:absolute; inset:-40px; border-radius:50%;
+    background: radial-gradient(circle, var(--glow), transparent 65%);
+    filter: blur(10px);
+    z-index:-1;
+  }
+
+  /* recurring mosaic motif — used as section-break marker instead of a plain rule */
+  .mosaic-mini{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    padding: 34px 0; border-bottom: 1px solid var(--line);
+  }
+  .mosaic-mini span{
+    width:9px; height:9px; border-radius:2px;
+    animation: pulse 3.6s ease-in-out infinite;
+  }
+  .mosaic-mini span:nth-child(1){ background:#1e3fd6; animation-delay:0s; }
+  .mosaic-mini span:nth-child(2){ background:#4f7bf5; animation-delay:.3s; }
+  .mosaic-mini span:nth-child(3){ background:#7ec8fb; animation-delay:.6s; }
+  .mosaic-mini span:nth-child(4){ background:#4f7bf5; animation-delay:.9s; }
+  .mosaic-mini span:nth-child(5){ background:#1e3fd6; animation-delay:1.2s; }
+
+  /* ---------- section heads ---------- */
+  .section-head{ max-width: 640px; margin-bottom: 56px; }
+  .section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+  .kicker{
+    font-family: var(--display); font-size: 11.5px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color: var(--blue-mid);
+    margin-bottom: 14px; display:block;
+  }
+  h2{
+    font-family: var(--display); font-weight:700; font-size: clamp(1.7rem, 3.2vw, 2.5rem); letter-spacing:-0.01em; margin-bottom:16px; line-height:1.15;
+  }
+  .section-head p{ color: var(--text-dim); font-size: 16.5px; }
+
+  section.pad{ padding: 110px 0; }
+  .divider{ height:1px; background: var(--line); }
+
+  /* ---------- positioning statement ---------- */
+  .statement{
+    padding: 90px 0; text-align:center; position:relative;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    background: linear-gradient(180deg, var(--bg-alt), var(--bg));
+  }
+  .statement blockquote{
+    font-family: var(--display); font-weight:600; font-size: clamp(1.5rem, 3.4vw, 2.35rem);
+    max-width: 880px; margin: 0 auto; line-height:1.35; letter-spacing:-0.01em;
+  }
+  .statement blockquote .hl{ color: var(--blue-light); }
+
+  /* ---------- services ---------- */
+  .services-grid{ display:grid; grid-template-columns: repeat(4, 1fr); gap:20px; }
+  .service-card{
+    background: var(--panel); border:1px solid var(--line); border-radius: var(--radius);
+    padding: 30px 24px; transition: transform .25s, border-color .25s, background .25s;
+  }
+  .service-card:hover{ transform: translateY(-6px); border-color: rgba(var(--blue-light-rgb),0.35); background: var(--panel-2); }
+  .service-num{ font-family: var(--display); font-size:11px; color: var(--text-faint); letter-spacing:0.1em; margin-bottom:18px; }
+  .service-card h3{ font-family: var(--display); font-size: 19px; margin-bottom:16px; }
+  .service-card ul li{
+    font-size: 14.5px; color: var(--text-dim); padding: 8px 0; border-top:1px solid var(--line);
+  }
+  .service-card ul li:first-child{ border-top:none; padding-top:0; }
+
+  /* ---------- examples strip ---------- */
+  .examples{ display:flex; gap:16px; overflow-x:auto; padding: 6px 0 18px; scrollbar-width:none; }
+  .examples::-webkit-scrollbar{ display:none; }
+  .example-card{
+    flex: 0 0 240px; background: var(--panel); border:1px solid var(--line); border-radius: 12px; padding: 22px;
+  }
+  .example-card .biz{ font-family: var(--display); font-size:14.5px; color: var(--blue-light); margin-bottom:10px; }
+  .example-card .what{ font-size: 13.5px; color: var(--text-dim); }
+
+  /* ---------- work / portfolio ---------- */
+  .work-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap:20px; }
+  .work-card{
+    background: var(--panel); border:1px solid var(--line); border-radius: var(--radius);
+    overflow:hidden; transition: transform .25s, border-color .25s, background .25s;
+    display:flex; flex-direction:column;
+  }
+  .work-card:hover{ transform: translateY(-6px); border-color: rgba(var(--blue-light-rgb),0.35); background: var(--panel-2); }
+  .work-preview{
+    position:relative; aspect-ratio: 16/10; overflow:hidden; border-bottom:1px solid var(--line);
+    background: var(--bg-alt);
+  }
+  .work-preview img{
+    position:absolute; top:0; left:0; width:100%; height:100%;
+    object-fit:cover; object-position: top center;
+  }
+  .work-body{ padding: 22px 24px 24px; display:flex; flex-direction:column; gap:10px; flex:1; }
+  .work-tag{ font-family: var(--display); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color: var(--blue-light); }
+  .work-card h3{ font-family: var(--display); font-size:18px; }
+  .work-card p{ font-size: 13.5px; color: var(--text-dim); line-height:1.55; flex:1; }
+  .work-link{
+    display:inline-flex; align-items:center; gap:6px; font-size:13.5px; font-weight:600;
+    color: var(--text); margin-top:4px;
+  }
+  .work-link:hover{ color: var(--blue-light); }
+
+  /* ---------- ratio ledger (pricing logic made visible) ---------- */
+  .ratio-ledger{
+    display:flex; align-items:flex-start; justify-content:center; gap:14px; flex-wrap:wrap;
+    padding: 26px 10px 30px; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    margin-bottom: 16px;
+  }
+  .rl-item{ display:flex; flex-direction:column; align-items:center; gap:7px; }
+  .rl-label{ font-size:10.5px; letter-spacing:.09em; text-transform:uppercase; color:var(--text-faint); font-family: var(--display); }
+  .rl-num{ font-family: var(--display); font-variant-numeric: tabular-nums; font-feature-settings:"tnum" 1; font-size:19px; font-weight:700; color:var(--text); }
+  .rl-bar{ width:38px; height:4px; background:var(--line); border-radius:2px; overflow:hidden; }
+  .rl-bar::after{
+    content:""; display:block; height:100%; width:100%;
+    background: linear-gradient(90deg, var(--blue-mid), var(--blue-light));
+    transform-origin:left; transform:scaleX(0);
+    transition: transform .7s cubic-bezier(.16,1,.3,1);
+    transition-delay: var(--rl-delay, 0ms);
+  }
+  .reveal.in-view .rl-bar::after{ transform: scaleX(var(--h, 1)); }
+  .rl-op{
+    align-self:center; margin-top:26px; font-family: var(--body); font-size:12.5px; font-weight:800;
+    color: var(--blue-light); opacity:.85; letter-spacing:.02em;
+  }
+  .rl-caption{ text-align:center; font-size:12.5px; color: var(--text-faint); margin-bottom:44px; }
+  .rl-caption strong{ color: var(--text-dim); }
+
+  /* ---------- pricing ---------- */
+  .pricing-grid{ display:grid; grid-template-columns: repeat(4, 1fr); gap:18px; align-items:stretch; }
+  .price-card{
+    background: var(--panel); border:1px solid var(--line); border-radius: var(--radius);
+    padding: 30px 24px; display:flex; flex-direction:column; position:relative;
+    transition: transform .25s, border-color .25s, box-shadow .25s;
+  }
+  .price-card:hover{ transform: translateY(-6px); }
+  .price-card.featured{
+    border-color: var(--blue-mid); background: linear-gradient(180deg, rgba(var(--blue-mid-rgb),0.10), var(--panel) 40%);
+    box-shadow: 0 20px 50px -20px var(--glow);
+  }
+  .badge{
+    position:absolute; top:-13px; left:24px; background: linear-gradient(135deg, var(--blue-light), var(--blue-mid));
+    color:#0a0d16; font-family: var(--display); font-weight:700; font-size:11px; letter-spacing:0.04em;
+    padding: 5px 12px; border-radius: 100px;
+  }
+  .price-best{ font-size:12.5px; color: var(--text-faint); margin-bottom:14px; min-height: 34px; }
+  .price-card h3{ font-family: var(--display); font-size: 20px; margin-bottom:6px; }
+  .price-amount{ font-family: var(--display); font-size: 34px; font-weight:700; margin: 6px 0 22px; color: var(--text); }
+  .price-amount span{ font-size:14px; color: var(--text-faint); font-family: var(--body); font-weight:600; }
+  .price-features{ flex:1; margin-bottom: 26px; }
+  .price-features li{
+    font-size: 13.7px; color: var(--text-dim); padding: 9px 0; border-top: 1px solid var(--line);
+    display:flex; gap:9px; align-items:flex-start;
+  }
+  .price-features li:first-child{ border-top:none; padding-top:0; }
+  .price-features li::before{ content:"✓"; color: var(--blue-light); font-weight:700; flex:0 0 auto; }
+  .price-features li.off{ color: var(--text-faint); }
+  .price-features li.off::before{ content:"–"; color: var(--text-faint); }
+
+  .custom-note{
+    margin-top: 26px; border: 1px dashed var(--line-strong); border-radius: var(--radius);
+    padding: 26px 28px; display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap;
+    background: rgba(var(--sheen-rgb),0.015);
+  }
+  .custom-note h4{ font-family: var(--display); font-size:16px; margin-bottom:6px; }
+  .custom-note p{ color: var(--text-dim); font-size: 14px; max-width: 520px; }
+
+  .diy-line{
+    text-align:center; margin-top: 34px; font-size: 14px; color: var(--text-faint);
+  }
+  .diy-line strong{ color: var(--text-dim); }
+
+  /* ---------- care plans ---------- */
+  .care-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap:20px; }
+
+  /* ---------- process ---------- */
+  .process-grid{ display:grid; grid-template-columns: repeat(4, 1fr); gap: 0; position:relative; }
+  .process-step{ position:relative; padding: 0 22px 0 0; }
+  .process-step:not(:last-child)::after{
+    content:""; position:absolute; top:26px; left: calc(100% - 22px); width: 44px; height:1px;
+    background: linear-gradient(90deg, var(--blue-mid), transparent);
+  }
+  .process-num{
+    width:52px; height:52px; border-radius: 12px; display:flex; align-items:center; justify-content:center;
+    font-family: var(--display); font-weight:700; font-size:18px; color:#fff;
+    background: linear-gradient(135deg, var(--blue-mid), var(--blue-dark));
+    margin-bottom: 20px;
+  }
+  .process-step h4{ font-family: var(--display); font-size:16px; margin-bottom:10px; }
+  .process-step p{ color: var(--text-dim); font-size:14px; }
+
+  /* ---------- why us: the agreement document ---------- */
+  .agreement-doc{
+    position:relative; border:1px solid var(--line-strong); border-radius: var(--radius);
+    background:
+      repeating-linear-gradient(var(--panel), var(--panel) 61px, rgba(var(--sheen-rgb),0.035) 62px),
+      var(--panel);
+    padding: 42px 46px 30px;
+  }
+  .doc-head{ display:flex; align-items:flex-start; justify-content:space-between; gap:20px; margin-bottom:8px; flex-wrap:wrap; }
+  .doc-head h3{ font-family: var(--display); font-size:17px; margin-bottom:6px; }
+  .doc-head p{ font-size:13.5px; color: var(--text-dim); }
+  .doc-stamp{
+    flex: 0 0 auto; border:2px dashed rgba(var(--blue-light-rgb),0.55); color: var(--blue-light);
+    font-family: var(--display); font-size:10px; letter-spacing:.12em; font-weight:700;
+    padding: 7px 13px; border-radius:7px; transform: rotate(-5deg);
+    white-space:nowrap;
+  }
+  .doc-clauses{ counter-reset: clause; margin-top:14px; }
+  .doc-clauses li{
+    list-style:none; display:flex; align-items:baseline; gap:16px;
+    padding: 18px 0; border-top:1px dashed var(--line-strong);
+  }
+  .doc-clauses li:first-child{ border-top:none; }
+  .clause-num{
+    font-family: var(--display); font-variant-numeric: tabular-nums; font-feature-settings:"tnum" 1;
+    color: var(--blue-mid); font-size:13px; flex:0 0 auto; padding-top:2px;
+  }
+  .clause-body{ flex:1; min-width:0; }
+  .clause-body h4{ font-family: var(--display); font-size:15px; margin-bottom:4px; }
+  .clause-body p{ font-size:13.5px; color: var(--text-dim); }
+  .clause-tag{
+    flex:0 0 auto; font-family: var(--display); font-size:10px; text-transform:uppercase; letter-spacing:.07em;
+    color: var(--text-faint); border:1px solid var(--line-strong); padding:5px 11px; border-radius:100px;
+  }
+
+  /* ---------- contact ---------- */
+  .contact-panel{
+    background: linear-gradient(135deg, rgba(var(--blue-mid-rgb),0.12), rgba(var(--bg-rgb),0.4));
+    border: 1px solid var(--line-strong); border-radius: 22px;
+    padding: 64px 56px; display:grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items:center;
+    position:relative; overflow:hidden;
+  }
+  .contact-panel::before{
+    content:""; position:absolute; width:340px; height:340px; border-radius:50%;
+    background: radial-gradient(circle, var(--glow), transparent 70%); top:-140px; right:-100px; filter: blur(10px);
+  }
+  .contact-panel h2{ margin-bottom:14px; }
+  .contact-panel p{ color: var(--text-dim); margin-bottom: 28px; font-size:15.5px; }
+
+  form.contact-form{ display:flex; flex-direction:column; gap:12px; position:relative; z-index:1; }
+  form.contact-form input, form.contact-form textarea{
+    width:100%; background: rgba(var(--sheen-rgb),0.04); border:1px solid var(--line-strong); border-radius:10px;
+    padding: 13px 16px; color: var(--text); font-family: var(--body); font-size:14.5px;
+  }
+  form.contact-form input::placeholder, form.contact-form textarea::placeholder{ color: var(--text-faint); }
+  form.contact-form input:focus, form.contact-form textarea:focus{ outline:none; border-color: var(--blue-mid); }
+  form.contact-form input:disabled, form.contact-form textarea:disabled{ opacity:.5; }
+  form.contact-form button:disabled{ opacity:.7; cursor:not-allowed; }
+  form.contact-form textarea{ resize:vertical; min-height:96px; }
+
+  /* ---------- selection ledger — itemized package/care summary in the contact form ---------- */
+  .selection-ledger{
+    background: rgba(var(--blue-mid-rgb),0.07); border:1px solid rgba(var(--blue-mid-rgb),0.28); border-radius:14px;
+    padding: 14px 16px 6px; display:flex; flex-direction:column;
+  }
+  .sl-head{
+    display:flex; align-items:center; gap:8px;
+    font-family: var(--display); font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+    color: var(--blue-light); margin-bottom:10px;
+  }
+  .sl-head-dot{
+    width:6px; height:6px; border-radius:2px; background: var(--blue-light);
+    box-shadow: 0 0 8px var(--blue-light); animation: livePulse 2.4s ease-in-out infinite;
+  }
+  .sl-row{
+    display:flex; align-items:center; gap:10px;
+    padding: 9px 0; border-top:1px solid rgba(var(--sheen-rgb),0.08); opacity:1;
+  }
+  .sl-head + .sl-row{ border-top:none; padding-top:0; }
+  .sl-dot{ flex:0 0 auto; width:9px; height:9px; border-radius:3px; }
+  .sl-dot-build{ background: var(--blue-dark); box-shadow: 0 0 10px rgba(28,63,209,0.55); }
+  .sl-dot-care{ background: var(--blue-light); box-shadow: 0 0 10px rgba(var(--blue-light-rgb),0.55); }
+  .sl-name{ flex:1 1 auto; font-size:14px; font-weight:600; color: var(--text); }
+  .sl-price{
+    font-family: var(--display); font-size:14px; font-weight:700; color: var(--text);
+    font-variant-numeric: tabular-nums;
+  }
+  .sl-remove{
+    display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto;
+    width:20px; height:20px; border-radius:50%; border:none; cursor:pointer;
+    background: rgba(var(--sheen-rgb),0.08); color: var(--text-dim); font-size:15px; line-height:1;
+    transition: background .2s, color .2s;
+  }
+  .sl-remove:hover{ background: rgba(var(--sheen-rgb),0.16); color: var(--text); }
+  .sl-total{
+    display:flex; align-items:baseline; gap:6px; flex-wrap:wrap;
+    font-size:12.5px; color: var(--text-faint);
+    padding: 10px 0 12px; border-top:1px dashed rgba(var(--sheen-rgb),0.14); margin-top:2px;
+  }
+  .sl-total strong{
+    font-family: var(--display); color: var(--blue-light); font-size:13px; font-variant-numeric: tabular-nums;
+  }
+  .sl-total-sep{ color: var(--text-faint); opacity:.6; }
+  .sl-enter{ transition: opacity .28s cubic-bezier(.16,1,.3,1), transform .28s cubic-bezier(.16,1,.3,1); }
+  .sl-enter-start{ opacity:0; transform: translateY(-5px); }
+  .sl-enter-end{ opacity:1; transform: translateY(0); }
+
+  /* ---------- booking call modal ---------- */
+  .booking-overlay{
+    position:fixed; inset:0; z-index:200; display:flex; align-items:center; justify-content:center;
+    background: rgba(6,7,12,0.72); backdrop-filter: blur(6px); padding:24px;
+  }
+  .booking-modal{
+    position:relative; width:100%; max-width:560px; max-height:88vh; overflow-y:auto;
+    background: var(--panel); border:1px solid var(--line-strong); border-radius: var(--radius);
+    padding: 34px 30px 30px;
+  }
+  .booking-modal h3{ font-size:20px; margin-bottom:6px; }
+  .booking-modal .booking-sub{ color: var(--text-dim); font-size:14.5px; margin-bottom:20px; }
+  #booking-widget-mount{ min-height:200px; }
+
+  /* ---------- package finder ---------- */
+  .finder-overlay{
+    position:fixed; inset:0; z-index:200; display:flex; align-items:center; justify-content:center;
+    background: rgba(6,7,12,0.72); backdrop-filter: blur(6px); padding:24px;
+  }
+  .finder-modal{
+    position:relative; width:100%; max-width:520px; max-height:88vh; overflow-y:auto;
+    background: var(--panel); border:1px solid var(--line-strong); border-radius: var(--radius);
+    padding: 34px 30px 30px;
+  }
+  .finder-close{
+    position:absolute; top:16px; right:16px; width:32px; height:32px; border-radius:50%;
+    border:1px solid var(--line-strong); background: rgba(var(--sheen-rgb),0.04); color: var(--text-dim);
+    font-size:17px; line-height:1; cursor:pointer; transition: background .2s, color .2s;
+  }
+  .finder-close:hover{ background: rgba(var(--sheen-rgb),0.1); color: var(--text); }
+  .finder-progress{ display:flex; gap:6px; margin-bottom:22px; }
+  .finder-progress span{ flex:1; height:3px; border-radius:100px; background: var(--line-strong); transition: background .25s; }
+  .finder-progress span.active{ background: var(--blue-mid); }
+  .finder-kicker{ font-family: var(--display); font-size:11.5px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color: var(--blue-light); }
+  .finder-step h3{ font-family: var(--display); font-size:21px; margin:10px 0 20px; line-height:1.3; }
+  .finder-options{ display:flex; flex-direction:column; gap:10px; }
+  .finder-option{
+    display:block; width:100%; text-align:left; padding:16px 18px; border-radius:12px;
+    border:1px solid var(--line-strong); background: rgba(var(--sheen-rgb),0.02); color: var(--text);
+    font-family: var(--body); font-size:14.5px; font-weight:600; cursor:pointer; transition: border-color .2s, background .2s, transform .08s;
+  }
+  .finder-option:hover{ border-color: var(--blue-light); background: rgba(var(--blue-light-rgb),0.06); }
+  .finder-option:active{ transform: scale(0.98); }
+  .finder-option .fo-sub{ display:block; margin-top:4px; font-size:13px; font-weight:500; color: var(--text-faint); }
+  .finder-back{ margin-top:18px; background:none; border:none; color: var(--text-faint); font-size:13px; font-weight:600; cursor:pointer; }
+  .finder-back:hover{ color: var(--text-dim); }
+  .finder-result-card{
+    border:1px solid rgba(var(--blue-mid-rgb),0.3); background: rgba(var(--blue-mid-rgb),0.08); border-radius:12px;
+    padding:18px 20px; margin-bottom:10px;
+  }
+  .finder-result-card .fr-label{ font-size:11.5px; color: var(--text-faint); text-transform:uppercase; letter-spacing:.06em; font-family: var(--display); margin-bottom:4px; }
+  .finder-result-card .fr-name{ font-family: var(--display); font-size:19px; font-weight:700; color: var(--text); }
+  .finder-restart{ margin-top:16px; background:none; border:none; color: var(--text-faint); font-size:13px; font-weight:600; cursor:pointer; text-decoration:underline; }
+  .finder-restart:hover{ color: var(--text-dim); }
+
+  .booking-cta{
+    display:flex; align-items:center; gap:16px; width:100%; text-align:left;
+    background: rgba(var(--blue-mid-rgb),0.09); border:1px solid rgba(var(--blue-mid-rgb),0.28); border-radius: var(--radius);
+    padding:16px 18px; margin-bottom:26px; cursor:pointer;
+    transition: background .2s, border-color .2s, transform .2s;
+    position:relative; z-index:1;
+  }
+  .booking-cta:hover{ background: rgba(var(--blue-mid-rgb),0.15); border-color: rgba(var(--blue-mid-rgb),0.45); transform: translateY(-1px); }
+  /* secondary variant: same interaction, quieter presence — this is the "already
+     sold, ready to talk now" path, not the first ask */
+  .booking-cta-secondary{
+    background: transparent; border-color: var(--line); padding:12px 16px; margin-top:22px; margin-bottom:0;
+  }
+  .booking-cta-secondary:hover{ background: rgba(var(--blue-mid-rgb),0.06); border-color: rgba(var(--blue-mid-rgb),0.3); }
+  .booking-cta-secondary .booking-cta-text strong{ font-size:14px; }
+  .booking-cta-icon{
+    flex:0 0 auto; width:38px; height:38px; border-radius:10px;
+    background: rgba(var(--blue-mid-rgb),0.16); color: var(--blue-light);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .booking-cta-icon svg{ width:19px; height:19px; }
+  .booking-cta-text{ flex:1 1 auto; display:flex; flex-direction:column; gap:2px; min-width:0; }
+  .booking-cta-text strong{ font-family: var(--display); font-size:15px; color: var(--text); font-weight:700; }
+  .booking-cta-text span{ font-size:13px; color: var(--text-dim); }
+  .booking-cta-arrow{ flex:0 0 auto; color: var(--blue-light); font-size:18px; transition: transform .2s; }
+  .booking-cta:hover .booking-cta-arrow{ transform: translateX(3px); }
+
+  .contact-direct{ display:flex; flex-direction:column; gap:16px; position:relative; z-index:1; }
+  .contact-direct a{ font-family: var(--display); font-size:15px; }
+  .contact-direct .label{ font-size:12px; color: var(--text-faint); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:4px; display:block; }
+
+  /* ---------- footer ---------- */
+  footer{ border-top:1px solid var(--line); padding: 44px 0; }
+  .footer-row{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+  .footer-row .brand{ font-size:15px; }
+  footer .meta{ color: var(--text-faint); font-size:13px; }
+  .footer-right{ display:flex; align-items:center; gap:22px; }
+  .lang-toggle-footer{ border-color: var(--line); }
+  .lang-toggle-footer button{ padding: 6px 12px; }
+  .footer-social{ display:flex; align-items:center; gap:14px; }
+  .footer-social a{ color: var(--text-faint); transition: color .2s; display:flex; }
+  .footer-social a:hover{ color: var(--blue-light); }
+  .footer-social svg{ width:18px; height:18px; }
+
+  /* mobile fallback for the mosaic — the same dot-pulse language used at the
+     section breaks, so the brand mark isn't simply absent once .mosaic hides */
+  .hero-mosaic-mobile{ display:none; }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 980px){
+    .hero-grid{ grid-template-columns: 1fr; }
+    .mosaic{ display:none; }
+    .hero-mosaic-mobile{ display:flex; align-items:center; gap:9px; margin-top:30px; }
+    .hero-mosaic-mobile span{ width:9px; height:9px; border-radius:2px; animation: pulse 3.6s ease-in-out infinite; }
+    .hero-mosaic-mobile span:nth-child(1){ background:#1e3fd6; animation-delay:0s; }
+    .hero-mosaic-mobile span:nth-child(2){ background:#4f7bf5; animation-delay:.3s; }
+    .hero-mosaic-mobile span:nth-child(3){ background:#7ec8fb; animation-delay:.6s; }
+    .hero-mosaic-mobile span:nth-child(4){ background:#4f7bf5; animation-delay:.9s; }
+    .hero-mosaic-mobile span:nth-child(5){ background:#1e3fd6; animation-delay:1.2s; }
+    .services-grid{ grid-template-columns: repeat(2,1fr); }
+    .work-grid{ grid-template-columns: repeat(2,1fr); }
+    .pricing-grid{ grid-template-columns: repeat(2,1fr); }
+    .care-grid{ grid-template-columns: 1fr; }
+    .process-grid{ grid-template-columns: repeat(2,1fr); gap: 40px 0; }
+    .process-step:not(:last-child)::after{ display:none; }
+    .contact-panel{ grid-template-columns: 1fr; padding: 44px 30px; }
+    .agreement-doc{ padding: 32px 24px 20px; }
+    .doc-stamp{ transform: rotate(0deg); }
+  }
+  @media (max-width: 680px){
+    .wrap{ padding: 0 20px; }
+    .nav{ padding: 14px 20px; }
+    .nav-links{ display:none; }
+    .burger{ display:flex; }
+    .mobile-menu{ display:flex; }
+    .services-grid{ grid-template-columns: 1fr; }
+    .pricing-grid{ grid-template-columns: 1fr; }
+    .work-grid{ grid-template-columns: 1fr; }
+    .process-grid{ grid-template-columns: 1fr; }
+    .nav-cta{ display:none; }
+    .hero-bg .coord{ display:none; }
+    .hero-bg .reg-mark, .hero-bg .reg-mark-2{ display:none; }
+    .hero{ padding: 60px 0 60px; }
+    section.pad{ padding: 70px 0; }
+    .custom-note{ flex-direction:column; align-items:flex-start; }
+    .ratio-ledger{ gap:10px 16px; }
+    .rl-op{ display:none; }
+    .doc-clauses li{ align-items:flex-start; }
+  }
+
+  /* ---------- faq ---------- */
+  .faq-list{ display:flex; flex-direction:column; max-width:760px; }
+  .faq-item{ border-bottom:1px solid var(--line); padding:22px 0; }
+  .faq-item:first-child{ border-top:1px solid var(--line); }
+  .faq-item summary{
+    cursor:pointer; list-style:none; display:flex; justify-content:space-between;
+    align-items:center; gap:16px; font-family: var(--display); font-size:16px;
+    font-weight:600; color: var(--text);
+  }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary::after{ content:"+"; font-size:20px; color: var(--text-faint); flex:0 0 auto; }
+  .faq-item[open] summary::after{ content:"–"; }
+  .faq-item p{ color: var(--text-dim); font-size:15px; line-height:1.6; margin-top:12px; max-width:620px; }
+
+  /* ---------- whatsapp float button ---------- */
+  .whatsapp-float{
+    position: fixed; right:22px; bottom:22px; z-index: 250;
+    width:56px; height:56px; border-radius:50%;
+    background:#25D366; color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow: 0 12px 30px rgba(37,211,102,0.4);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .whatsapp-float:hover{ transform: translateY(-3px); box-shadow: 0 16px 36px rgba(37,211,102,0.5); }
+  .whatsapp-float svg{ width:28px; height:28px; }
+  @media (max-width: 900px){
+    .whatsapp-float{ right:16px; bottom:100px; width:52px; height:52px; }
+  }
+
+  /* ---------- cookie consent banner ---------- */
+  .consent-banner{
+    position: fixed; left:20px; right:20px; bottom:20px; z-index: 300;
+    max-width: 760px; margin: 0 auto;
+    background: var(--panel); border:1px solid var(--line); border-radius: var(--radius);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    padding: 22px 24px; display:flex; align-items:center; gap:22px; flex-wrap:wrap;
+  }
+  .consent-text{ flex:1 1 320px; font-size:13.5px; line-height:1.55; color: var(--text-dim); }
+  .consent-text strong{ color: var(--text); font-family: var(--display); font-size:15px; display:block; margin-bottom:6px; }
+  .consent-actions{ display:flex; gap:10px; flex-wrap:wrap; }
+  @media (max-width: 680px){
+    .consent-banner{ left:10px; right:10px; bottom:10px; padding:14px 16px; gap:12px; }
+    .consent-text{ font-size:12px; line-height:1.4; flex-basis:100%; }
+    .consent-text strong{ font-size:13.5px; margin-bottom:3px; }
+    .consent-actions{ flex-wrap:nowrap; gap:8px; flex-basis:100%; }
+    .consent-actions .btn{ flex:1 1 0; text-align:center; padding:9px 10px; font-size:13px; }
+  }
+</style>
+</head>
+<body x-data="{
+    lang: 'sq',
+    mobileOpen: false,
+    selectedPackage: '',
+    selectedBuild: '',
+    selectedCare: '',
+    selectedBuildPrice: '',
+    selectedCarePrice: '',
+    buildPriceMap: { 'Starter':'€249', 'Business':'€499', 'Premium':'€899', 'E-commerce':'€1.399' },
+    carePriceMap: { 'Kujdes Bazë':'€29', 'Kujdes Standard':'€59', 'Kujdes Premium':'€99' },
+    get careSuffix() {
+      return this.lang === 'sq' ? '/muaj' : (this.lang === 'de' ? '/Mon.' : '/mo');
+    },
+    message: '',
+    removeBuild() {
+      this.selectedBuild = ''; this.selectedBuildPrice = '';
+      this.selectedPackage = [this.selectedBuild, this.selectedCare].filter(Boolean).join(' + ');
+    },
+    removeCare() {
+      this.selectedCare = ''; this.selectedCarePrice = '';
+      this.selectedPackage = [this.selectedBuild, this.selectedCare].filter(Boolean).join(' + ');
+    },
+    choosePackage(type, nameSq, nameEn) {
+      nameEn = nameEn || nameSq;
+      const label = this.lang === 'sq' ? nameSq : nameEn;
+      if (type === 'care') {
+        this.selectedCare = label;
+        this.selectedCarePrice = this.carePriceMap[nameSq] || '';
+      } else {
+        this.selectedBuild = label;
+        this.selectedBuildPrice = this.buildPriceMap[nameSq] || '';
+      }
+      this.selectedPackage = [this.selectedBuild, this.selectedCare].filter(Boolean).join(' + ');
+      const b = this.selectedBuild, c = this.selectedCare;
+      if (this.lang === 'sq') {
+        this.message = (b && c) ? `Përshëndetje! Jam i/e interesuar për paketën ${b} me ${c}. `
+          : b ? `Përshëndetje! Jam i/e interesuar për paketën ${b}. `
+          : `Përshëndetje! Jam i/e interesuar për ${c}. `;
+      } else if (this.lang === 'de') {
+        this.message = (b && c) ? `Hallo! Ich interessiere mich für das Paket ${b} mit ${c}. `
+          : b ? `Hallo! Ich interessiere mich für das Paket ${b}. `
+          : `Hallo! Ich interessiere mich für ${c}. `;
+      } else {
+        this.message = (b && c) ? `Hi, I'm interested in the ${b} package with ${c}. `
+          : b ? `Hi, I'm interested in the ${b} package. `
+          : `Hi, I'm interested in ${c}. `;
+      }
+      const scrollTargetId = (type === 'build' && !this.selectedCare) ? 'kujdes' : 'kontakt';
+      this.$nextTick(() => {
+        const target = document.getElementById(scrollTargetId);
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+        else window.location.href = 'kontakt.html';
+      });
+    },
+    bookingOpen: false,
+    bookingLoaded: false,
+    openBooking() {
+      this.bookingOpen = true;
+      if (this.bookingLoaded) return;
+      this.bookingLoaded = true;
+      this.$nextTick(() => {
+        window.Booker = window.Booker || function () { (window.Booker.q = window.Booker.q || []).push(arguments); };
+        const s = document.createElement('script');
+        s.src = 'https://http--dashboard--kb2ykp7rh5w2.code.run/widget/loader.js';
+        s.async = true;
+        document.head.appendChild(s);
+        const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+        window.Booker('init', {
+          target: '#booking-widget-mount',
+          tenantId: 'ce8bb0df-135c-41be-86dd-aa10ef6599d7',
+          embedToken: 'c304318759d4156fe9ef7b291d1b47e049738d67fc8d7d0c',
+          resourceId: 'b3f43a42-d1d3-4c4a-8509-481ba0c0fc4b',
+          apiBaseUrl: 'https://http--backend--kb2ykp7rh5w2.code.run',
+          bookingPageUrl: 'https://http--dashboard--kb2ykp7rh5w2.code.run/widget/booking-page/index.html',
+          theme: prefersLight ? 'light' : 'dark',
+          accentColor: prefersLight ? '#3b63e0' : '#4f7bf5',
+          surfaceColor: prefersLight ? '#ffffff' : '#12151f',
+          radius: '10px',
+          fontFamily: 'Manrope, sans-serif',
+          lang: this.lang === 'sq' ? 'sq' : 'en',
+          scrollOnStepChange: false,
+        });
+      });
+    },
+    finderOpen: false,
+    finderStep: 1,
+    finderAnswers: { goal:'', size:'', care:'' },
+    finderBuilds: {
+      starter:  { sq:'Starter',    en:'Starter' },
+      business: { sq:'Business',   en:'Business' },
+      premium:  { sq:'Premium',    en:'Premium' },
+      ecommerce:{ sq:'E-commerce', en:'E-commerce' }
+    },
+    finderCares: {
+      basic:    { sq:'Kujdes Bazë',     en:'Care Basic' },
+      standard: { sq:'Kujdes Standard', en:'Care Standard' },
+      premium:  { sq:'Kujdes Premium',  en:'Care Premium' }
+    },
+    finderStart() {
+      this.finderStep = 1;
+      this.finderAnswers = { goal:'', size:'', care:'' };
+      this.finderOpen = true;
+    },
+    finderSelectGoal(val) {
+      this.finderAnswers.goal = val;
+      this.finderStep = (val === 'ecommerce') ? 3 : 2;
+    },
+    finderSelectSize(val) {
+      this.finderAnswers.size = val;
+      this.finderStep = 3;
+    },
+    finderSelectCare(val) {
+      this.finderAnswers.care = val;
+      this.finderStep = 4;
+    },
+    get finderBuild() {
+      const key = this.finderAnswers.goal === 'ecommerce' ? 'ecommerce' : this.finderAnswers.size;
+      return this.finderBuilds[key] || null;
+    },
+    get finderCare() {
+      return this.finderCares[this.finderAnswers.care] || null;
+    },
+    chooseFinderResult() {
+      const b = this.finderBuild, c = this.finderCare;
+      if (!b || !c) return;
+      this.selectedBuild = this.lang === 'sq' ? b.sq : b.en;
+      this.selectedCare = this.lang === 'sq' ? c.sq : c.en;
+      this.selectedBuildPrice = this.buildPriceMap[b.sq] || '';
+      this.selectedCarePrice = this.carePriceMap[c.sq] || '';
+      this.selectedPackage = [this.selectedBuild, this.selectedCare].filter(Boolean).join(' + ');
+      if (this.lang === 'sq') {
+        this.message = `Përshëndetje! Testi i paketave më sugjeroi paketën ${b.sq} me ${c.sq}. `;
+      } else if (this.lang === 'de') {
+        this.message = `Hallo! Der Paket-Finder hat mir das Paket ${b.en} mit ${c.en} empfohlen. `;
+      } else {
+        this.message = `Hi, the package finder recommended the ${b.en} package with ${c.en}. `;
+      }
+      this.finderOpen = false;
+      this.$nextTick(() => {
+        const target = document.getElementById('kontakt');
+        if (target) target.scrollIntoView({ behavior:'smooth' });
+        else window.location.href = 'kontakt.html';
+      });
+    }
+  }" x-init="document.documentElement.lang = lang" x-effect="document.documentElement.lang = lang; document.body.style.overflow = finderOpen ? 'hidden' : ''">
+
+  <header>
+    <div class="nav">
+      <a href="index.html" class="brand"><img src="assets/logo.png" alt="Programerat"> Programerat</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="sherbimet.html" data-section="sherbimet"><span x-show="lang==='sq'">Shërbimet</span><span x-show="lang==='en'" x-cloak>Services</span><span x-show="lang==='de'" x-cloak>Dienstleistungen</span></a>
+        <a href="punet.html" data-section="punet"><span x-show="lang==='sq'">Punët</span><span x-show="lang==='en'" x-cloak>Work</span><span x-show="lang==='de'" x-cloak>Arbeiten</span></a>
+        <a href="cmimet.html" data-section="cmimet"><span x-show="lang==='sq'">Çmimet</span><span x-show="lang==='en'" x-cloak>Pricing</span><span x-show="lang==='de'" x-cloak>Preise</span></a>
+        <a href="si-punojme.html" data-section="si-punojme"><span x-show="lang==='sq'">Si punojmë</span><span x-show="lang==='en'" x-cloak>Process</span><span x-show="lang==='de'" x-cloak>Prozess</span></a>
+        <a href="kontakt.html" data-section="kontakt"><span x-show="lang==='sq'">Kontakt</span><span x-show="lang==='en'" x-cloak>Contact</span><span x-show="lang==='de'" x-cloak>Kontakt</span></a>
+        <span class="nav-indicator" id="navIndicator">
+          <span class="nav-idx" id="navIdx"></span>
+          <span class="nav-tick"></span>
+        </span>
+      </nav>
+      <div class="nav-right">
+        <a href="fillo-projektin.html" class="btn btn-primary btn-sm nav-cta">
+          <span x-show="lang==='sq'">Demo falas</span><span x-show="lang==='en'" x-cloak>Free demo</span><span x-show="lang==='de'" x-cloak>Kostenlose Demo</span>
+        </a>
+        <button class="burger" :class="mobileOpen && 'open'" @click="mobileOpen = !mobileOpen" aria-label="Menu">
+          <span class="bg-cell c1"></span><span class="bg-cell c2"></span><span class="bg-cell c3"></span><span class="bg-cell c4"></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" :class="mobileOpen && 'open'" @click="mobileOpen=false">
+      <a href="sherbimet.html"><span class="mm-idx">01</span><span x-show="lang==='sq'">Shërbimet</span><span x-show="lang==='en'" x-cloak>Services</span><span x-show="lang==='de'" x-cloak>Dienstleistungen</span></a>
+      <a href="punet.html"><span class="mm-idx">02</span><span x-show="lang==='sq'">Punët</span><span x-show="lang==='en'" x-cloak>Work</span><span x-show="lang==='de'" x-cloak>Arbeiten</span></a>
+      <a href="cmimet.html"><span class="mm-idx">03</span><span x-show="lang==='sq'">Çmimet</span><span x-show="lang==='en'" x-cloak>Pricing</span><span x-show="lang==='de'" x-cloak>Preise</span></a>
+      <a href="si-punojme.html"><span class="mm-idx">04</span><span x-show="lang==='sq'">Si punojmë</span><span x-show="lang==='en'" x-cloak>Process</span><span x-show="lang==='de'" x-cloak>Prozess</span></a>
+      <a href="kontakt.html"><span class="mm-idx">05</span><span x-show="lang==='sq'">Kontakt</span><span x-show="lang==='en'" x-cloak>Contact</span><span x-show="lang==='de'" x-cloak>Kontakt</span></a>
+      <a href="fillo-projektin.html" class="btn btn-primary btn-block mobile-cta" @click="mobileOpen=false">
+        <span x-show="lang==='sq'">Demo falas</span><span x-show="lang==='en'" x-cloak>Free demo</span><span x-show="lang==='de'" x-cloak>Kostenlose Demo</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ============ BOOKING CALL MODAL ============ -->
+  <div class="booking-overlay" x-show="bookingOpen" x-cloak x-transition.opacity @keydown.escape.window="bookingOpen=false" @click.self="bookingOpen=false" role="dialog" aria-modal="true">
+    <div class="booking-modal">
+      <button type="button" class="finder-close" @click="bookingOpen=false" aria-label="Close">×</button>
+      <h3><span x-show="lang==='sq'">Rezervo një thirrje falas</span><span x-show="lang==='en'" x-cloak>Book a free call</span><span x-show="lang==='de'" x-cloak>Kostenloses Gespräch buchen</span></h3>
+      <p class="booking-sub">
+        <span x-show="lang==='sq'">30 minuta, pa detyrime — zgjidhni një kohë që ju përshtatet.</span>
+        <span x-show="lang==='en'" x-cloak>30 minutes, no commitment — pick a time that works for you.</span><span x-show="lang==='de'" x-cloak>30 Minuten, unverbindlich — wählen Sie eine passende Zeit.</span>
+      </p>
+      <div id="booking-widget-mount"></div>
+    </div>
+  </div>
+
+  <!-- ============ PACKAGE FINDER MODAL ============ -->
+  <div class="finder-overlay" x-show="finderOpen" x-cloak x-transition.opacity @keydown.escape.window="finderOpen=false" @click.self="finderOpen=false" role="dialog" aria-modal="true">
+    <div class="finder-modal">
+      <button type="button" class="finder-close" @click="finderOpen=false" aria-label="Close">×</button>
+      <div class="finder-progress">
+        <span :class="finderStep>=1 && 'active'"></span>
+        <span :class="finderStep>=2 && 'active'"></span>
+        <span :class="finderStep>=3 && 'active'"></span>
+        <span :class="finderStep>=4 && 'active'"></span>
+      </div>
+
+      <!-- Step 1: goal -->
+      <template x-if="finderStep===1">
+        <div class="finder-step">
+          <span class="finder-kicker"><span x-show="lang==='sq'">Pyetja 1 nga 3</span><span x-show="lang==='en'" x-cloak>Question 1 of 3</span><span x-show="lang==='de'" x-cloak>Frage 1 von 3</span></span>
+          <h3><span x-show="lang==='sq'">Çfarë ju nevojitet kryesisht?</span><span x-show="lang==='en'" x-cloak>What do you mainly need?</span><span x-show="lang==='de'" x-cloak>Was brauchen Sie hauptsächlich?</span></h3>
+          <div class="finder-options">
+            <button type="button" class="finder-option" @click="finderSelectGoal('showcase')">
+              <span x-show="lang==='sq'">Një faqe që tregon biznesin tim dhe gjendet nga klientët</span><span x-show="lang==='en'" x-cloak>A website that showcases my business and gets found by customers</span><span x-show="lang==='de'" x-cloak>Eine Website, die mein Unternehmen präsentiert und von Kunden gefunden wird</span>
+            </button>
+            <button type="button" class="finder-option" @click="finderSelectGoal('ecommerce')">
+              <span x-show="lang==='sq'">Një dyqan online për të shitur produkte</span><span x-show="lang==='en'" x-cloak>An online store to sell products</span><span x-show="lang==='de'" x-cloak>Einen Online-Shop, um Produkte zu verkaufen</span>
+            </button>
+          </div>
+        </div>
+      </template>
+
+      <!-- Step 2: size / complexity (skipped for ecommerce) -->
+      <template x-if="finderStep===2">
+        <div class="finder-step">
+          <span class="finder-kicker"><span x-show="lang==='sq'">Pyetja 2 nga 3</span><span x-show="lang==='en'" x-cloak>Question 2 of 3</span><span x-show="lang==='de'" x-cloak>Frage 2 von 3</span></span>
+          <h3><span x-show="lang==='sq'">Sa e madhe/komplekse duhet të jetë faqja?</span><span x-show="lang==='en'" x-cloak>How big or complex does the site need to be?</span><span x-show="lang==='de'" x-cloak>Wie groß oder komplex muss die Website sein?</span></h3>
+          <div class="finder-options">
+            <button type="button" class="finder-option" @click="finderSelectSize('starter')">
+              <span x-show="lang==='sq'">E thjeshtë — një faqe e vetme mjafton</span><span x-show="lang==='en'" x-cloak>Simple — one page is enough</span><span x-show="lang==='de'" x-cloak>Einfach — eine Seite reicht</span>
+              <span class="fo-sub"><span x-show="lang==='sq'">P.sh. biznes i ri që do prani të shpejtë</span><span x-show="lang==='en'" x-cloak>e.g. a new business that needs a fast, credible presence</span><span x-show="lang==='de'" x-cloak>z. B. ein neues Unternehmen, das schnell einen glaubwürdigen Auftritt braucht</span></span>
+            </button>
+            <button type="button" class="finder-option" @click="finderSelectSize('business')">
+              <span x-show="lang==='sq'">Disa faqe, dhe dua ta redaktoj vetë përmbajtjen</span><span x-show="lang==='en'" x-cloak>Several pages, and I want to edit content myself</span><span x-show="lang==='de'" x-cloak>Mehrere Seiten, und ich möchte Inhalte selbst bearbeiten</span>
+              <span class="fo-sub"><span x-show="lang==='sq'">P.sh. blog, galeri, Google Business Profile</span><span x-show="lang==='en'" x-cloak>e.g. blog, gallery, Google Business Profile</span><span x-show="lang==='de'" x-cloak>z. B. Blog, Galerie, Google Unternehmensprofil</span></span>
+            </button>
+            <button type="button" class="finder-option" @click="finderSelectSize('premium')">
+              <span x-show="lang==='sq'">Shumë faqe, dygjuhëshe ose disa lokacione</span><span x-show="lang==='en'" x-cloak>Many pages, bilingual, or multiple locations</span><span x-show="lang==='de'" x-cloak>Viele Seiten, zweisprachig oder mehrere Standorte</span>
+              <span class="fo-sub"><span x-show="lang==='sq'">P.sh. firmë ambicioze me nevoja të personalizuara</span><span x-show="lang==='en'" x-cloak>e.g. an ambitious firm with fully custom needs</span><span x-show="lang==='de'" x-cloak>z. B. ein ambitioniertes Unternehmen mit komplett individuellen Anforderungen</span></span>
+            </button>
+          </div>
+          <button type="button" class="finder-back" @click="finderStep=1">
+            <span x-show="lang==='sq'">← Kthehu</span><span x-show="lang==='en'" x-cloak>← Back</span><span x-show="lang==='de'" x-cloak>← Zurück</span>
+          </button>
+        </div>
+      </template>
+
+      <!-- Step 3: ongoing care -->
+      <template x-if="finderStep===3">
+        <div class="finder-step">
+          <span class="finder-kicker"><span x-show="lang==='sq'">Pyetja 3 nga 3</span><span x-show="lang==='en'" x-cloak>Question 3 of 3</span><span x-show="lang==='de'" x-cloak>Frage 3 von 3</span></span>
+          <h3><span x-show="lang==='sq'">Sa kujdes të vazhdueshëm doni pas lançimit?</span><span x-show="lang==='en'" x-cloak>How much ongoing care do you want after launch?</span><span x-show="lang==='de'" x-cloak>Wie viel laufende Betreuung möchten Sie nach dem Start?</span></h3>
+          <div class="finder-options">
+            <button type="button" class="finder-option" @click="finderSelectCare('basic')">
+              <span x-show="lang==='sq'">Vetëm ta mbani online dhe të sigurt</span><span x-show="lang==='en'" x-cloak>Just keep it online and secure</span><span x-show="lang==='de'" x-cloak>Nur online und sicher halten</span>
+            </button>
+            <button type="button" class="finder-option" @click="finderSelectCare('standard')">
+              <span x-show="lang==='sq'">Ndryshime dhe përditësime të rregullta çdo muaj</span><span x-show="lang==='en'" x-cloak>Regular changes and updates every month</span><span x-show="lang==='de'" x-cloak>Regelmäßige Änderungen und Updates jeden Monat</span>
+            </button>
+            <button type="button" class="finder-option" @click="finderSelectCare('premium')">
+              <span x-show="lang==='sq'">Menaxhim aktiv — ndryshime të shpeshta ose dyqan online</span><span x-show="lang==='en'" x-cloak>Active management — frequent changes, or it's an online store</span><span x-show="lang==='de'" x-cloak>Aktive Verwaltung — häufige Änderungen, oder es ist ein Online-Shop</span>
+            </button>
+          </div>
+          <button type="button" class="finder-back" @click="finderStep = (finderAnswers.goal==='ecommerce' ? 1 : 2)">
+            <span x-show="lang==='sq'">← Kthehu</span><span x-show="lang==='en'" x-cloak>← Back</span><span x-show="lang==='de'" x-cloak>← Zurück</span>
+          </button>
+        </div>
+      </template>
+
+      <!-- Step 4: result -->
+      <template x-if="finderStep===4">
+        <div class="finder-step">
+          <span class="finder-kicker"><span x-show="lang==='sq'">Rezultati juaj</span><span x-show="lang==='en'" x-cloak>Your result</span><span x-show="lang==='de'" x-cloak>Ihr Ergebnis</span></span>
+          <h3><span x-show="lang==='sq'">Kjo është kombinimi që ju rekomandojmë:</span><span x-show="lang==='en'" x-cloak>Here's the combination we recommend:</span><span x-show="lang==='de'" x-cloak>Das ist die Kombination, die wir empfehlen:</span></h3>
+          <div class="finder-result-card">
+            <div class="fr-label"><span x-show="lang==='sq'">Paketa e ndërtimit</span><span x-show="lang==='en'" x-cloak>Build package</span><span x-show="lang==='de'" x-cloak>Aufbau-Paket</span></div>
+            <div class="fr-name" x-text="lang==='sq' ? finderBuild?.sq : finderBuild?.en"></div>
+          </div>
+          <div class="finder-result-card">
+            <div class="fr-label"><span x-show="lang==='sq'">Kujdesi mujor</span><span x-show="lang==='en'" x-cloak>Care plan</span><span x-show="lang==='de'" x-cloak>Betreuungsplan</span></div>
+            <div class="fr-name" x-text="lang==='sq' ? finderCare?.sq : finderCare?.en"></div>
+          </div>
+          <a href="#kontakt" class="btn btn-primary btn-block" style="margin-top:16px" @click="chooseFinderResult()">
+            <span x-show="lang==='sq'">Vazhdo te kontakti</span><span x-show="lang==='en'" x-cloak>Continue to contact</span><span x-show="lang==='de'" x-cloak>Weiter zum Kontakt</span>
+          </a>
+          <button type="button" class="finder-restart" @click="finderStart()">
+            <span x-show="lang==='sq'">Rifillo testin</span><span x-show="lang==='en'" x-cloak>Retake the quiz</span><span x-show="lang==='de'" x-cloak>Test wiederholen</span>
+          </button>
+        </div>
+      </template>
+    </div>
+  </div>
+
+  <main>
+  <!-- ============ PRICING ============ -->
+  <section id="cmimet" class="pad">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker"><span x-show="lang==='sq'">Çmimet</span><span x-show="lang==='en'" x-cloak>Pricing</span><span x-show="lang==='de'" x-cloak>Preise</span></span>
+        <h2><span x-show="lang==='sq'">Çmime transparente, pa surpriza.</span><span x-show="lang==='en'" x-cloak>Transparent pricing. No surprises.</span><span x-show="lang==='de'" x-cloak>Transparente Preise. Keine Überraschungen.</span></h2>
+        <p><span x-show="lang==='sq'">Katër paketa fikse ndërtimi — çdo gjë e listuar, asgjë e fshehur.</span><span x-show="lang==='en'" x-cloak>Four fixed build packages — everything listed, nothing hidden.</span><span x-show="lang==='de'" x-cloak>Vier feste Baupakete — alles aufgelistet, nichts versteckt.</span></p>
+      </div>
+
+      <div class="ratio-ledger reveal">
+        <div class="rl-item">
+          <span class="rl-label">Starter</span>
+          <span class="rl-num">€249</span>
+          <span class="rl-bar" style="--h:0.178; --rl-delay:0ms;"></span>
+        </div>
+        <div class="rl-op">×2.0</div>
+        <div class="rl-item">
+          <span class="rl-label">Business</span>
+          <span class="rl-num">€499</span>
+          <span class="rl-bar" style="--h:0.357; --rl-delay:120ms;"></span>
+        </div>
+        <div class="rl-op">×1.8</div>
+        <div class="rl-item">
+          <span class="rl-label">Premium</span>
+          <span class="rl-num">€899</span>
+          <span class="rl-bar" style="--h:0.643; --rl-delay:240ms;"></span>
+        </div>
+        <div class="rl-op">×1.56</div>
+        <div class="rl-item">
+          <span class="rl-label">E-commerce</span>
+          <span class="rl-num">€1.399</span>
+          <span class="rl-bar" style="--h:1; --rl-delay:360ms;"></span>
+        </div>
+      </div>
+      <p class="rl-caption">
+        <span x-show="lang==='sq'">Çdo shkallë çmimesh është <strong>llogaritur me qëllim</strong> — jo hamendje, dhe jo e fshehur pas një formulari.</span>
+        <span x-show="lang==='en'" x-cloak>Every price step is <strong>calculated on purpose</strong> — not guesswork, and never hidden behind a form.</span><span x-show="lang==='de'" x-cloak>Jede Preisstufe ist <strong>bewusst kalkuliert</strong> — kein Rätselraten, niemals versteckt hinter einem Formular.</span>
+      </p>
+
+      <div class="pricing-grid">
+        <!-- Starter -->
+        <div class="price-card reveal reveal-1">
+          <div class="price-best"><span x-show="lang==='sq'">Për biznese të reja që duan prani të besueshme, shpejt</span><span x-show="lang==='en'" x-cloak>For new businesses that need a credible presence, fast</span><span x-show="lang==='de'" x-cloak>Für neue Unternehmen, die schnell einen glaubwürdigen Auftritt brauchen</span></div>
+          <h3>Starter</h3>
+          <div class="price-amount">€249</div>
+          <ul class="price-features">
+            <li><span x-show="lang==='sq'">Faqe një-faqëshe (deri 5 seksione)</span><span x-show="lang==='en'" x-cloak>One-page site (up to 5 sections)</span><span x-show="lang==='de'" x-cloak>Einseitige Website (bis zu 5 Bereiche)</span></li>
+            <li><span x-show="lang==='sq'">Dizajn profesional me markën tuaj</span><span x-show="lang==='en'" x-cloak>Professional template, your branding</span><span x-show="lang==='de'" x-cloak>Professionelle Vorlage, Ihr Branding</span></li>
+            <li><span x-show="lang==='sq'">Formular kontakti, WhatsApp, Google Maps</span><span x-show="lang==='en'" x-cloak>Contact form, WhatsApp, Google Maps</span><span x-show="lang==='de'" x-cloak>Kontaktformular, WhatsApp, Google Maps</span></li>
+            <li><span x-show="lang==='sq'">SEO bazë</span><span x-show="lang==='en'" x-cloak>Basic SEO setup</span><span x-show="lang==='de'" x-cloak>Grundlegende SEO-Einrichtung</span></li>
+            <li class="off"><span x-show="lang==='sq'">Editim vetjak (CMS)</span><span x-show="lang==='en'" x-cloak>Self-editing (CMS)</span><span x-show="lang==='de'" x-cloak>Selbstbearbeitung (CMS)</span></li>
+            <li><span x-show="lang==='sq'">Dorëzim ~1 javë</span><span x-show="lang==='en'" x-cloak>~1 week delivery</span><span x-show="lang==='de'" x-cloak>~1 Woche Lieferzeit</span></li>
+            <li><span x-show="lang==='sq'">2 javë mbështetje</span><span x-show="lang==='en'" x-cloak>2 weeks of support</span><span x-show="lang==='de'" x-cloak>2 Wochen Support</span></li>
+          </ul>
+          <a href="#kujdes" class="btn btn-ghost btn-block" @click.prevent="choosePackage('build', 'Starter')"><span x-show="lang==='sq'">Zgjidh Starter</span><span x-show="lang==='en'" x-cloak>Choose Starter</span><span x-show="lang==='de'" x-cloak>Starter wählen</span></a>
+        </div>
+
+        <!-- Business -->
+        <div class="price-card featured reveal reveal-2">
+          <span class="badge"><span x-show="lang==='sq'">Më e kërkuara</span><span x-show="lang==='en'" x-cloak>Most popular</span><span x-show="lang==='de'" x-cloak>Am beliebtesten</span></span>
+          <div class="price-best"><span x-show="lang==='sq'">Për biznese të vendosura që duan të gjenden dhe zgjidhen</span><span x-show="lang==='en'" x-cloak>For established businesses that want to be found and chosen</span><span x-show="lang==='de'" x-cloak>Für etablierte Unternehmen, die gefunden und gewählt werden wollen</span></div>
+          <h3>Business</h3>
+          <div class="price-amount">€499</div>
+          <ul class="price-features">
+            <li><span x-show="lang==='sq'">5–8 faqe</span><span x-show="lang==='en'" x-cloak>5–8 pages</span><span x-show="lang==='de'" x-cloak>5–8 Seiten</span></li>
+            <li><span x-show="lang==='sq'">Dizajn gjysmë-i-personalizuar</span><span x-show="lang==='en'" x-cloak>Semi-custom design</span><span x-show="lang==='de'" x-cloak>Teilweise individuelles Design</span></li>
+            <li><span x-show="lang==='sq'">Editim vetjak (CMS)</span><span x-show="lang==='en'" x-cloak>Self-editing (CMS)</span><span x-show="lang==='de'" x-cloak>Selbstbearbeitung (CMS)</span></li>
+            <li><span x-show="lang==='sq'">Blog, galeri, Google Business Profile</span><span x-show="lang==='en'" x-cloak>Blog, gallery, Google Business Profile</span><span x-show="lang==='de'" x-cloak>Blog, Galerie, Google Unternehmensprofil</span></li>
+            <li><span x-show="lang==='sq'">SEO i plotë në-faqe + analitikë</span><span x-show="lang==='en'" x-cloak>Full on-page SEO + analytics</span><span x-show="lang==='de'" x-cloak>Vollständiges On-Page-SEO + Analytics</span></li>
+            <li><span x-show="lang==='sq'">Dorëzim 2–3 javë</span><span x-show="lang==='en'" x-cloak>2–3 weeks delivery</span><span x-show="lang==='de'" x-cloak>2–3 Wochen Lieferzeit</span></li>
+            <li><span x-show="lang==='sq'">1 muaj mbështetje</span><span x-show="lang==='en'" x-cloak>1 month of support</span><span x-show="lang==='de'" x-cloak>1 Monat Support</span></li>
+          </ul>
+          <a href="#kujdes" class="btn btn-primary btn-block" @click.prevent="choosePackage('build', 'Business')"><span x-show="lang==='sq'">Zgjidh Business</span><span x-show="lang==='en'" x-cloak>Choose Business</span><span x-show="lang==='de'" x-cloak>Business wählen</span></a>
+        </div>
+
+        <!-- Premium -->
+        <div class="price-card reveal reveal-3">
+          <div class="price-best"><span x-show="lang==='sq'">Për firma ambicioze, shumë-gjuhëshe, shumë-lokacione</span><span x-show="lang==='en'" x-cloak>For ambitious, multilingual, multi-location firms</span><span x-show="lang==='de'" x-cloak>Für ambitionierte, mehrsprachige Unternehmen mit mehreren Standorten</span></div>
+          <h3>Premium</h3>
+          <div class="price-amount">€899</div>
+          <ul class="price-features">
+            <li><span x-show="lang==='sq'">10–15 faqe</span><span x-show="lang==='en'" x-cloak>10–15 pages</span><span x-show="lang==='de'" x-cloak>10–15 Seiten</span></li>
+            <li><span x-show="lang==='sq'">Dizajn plotësisht i personalizuar</span><span x-show="lang==='en'" x-cloak>Fully custom design</span><span x-show="lang==='de'" x-cloak>Vollständig individuelles Design</span></li>
+            <li><span x-show="lang==='sq'">Faqe dygjuhëshe (p.sh. SHQ/EN)</span><span x-show="lang==='en'" x-cloak>Bilingual site (e.g. AL/EN)</span><span x-show="lang==='de'" x-cloak>Zweisprachige Website (z. B. AL/EN)</span></li>
+            <li><span x-show="lang==='sq'">Ndihmë me tekste + rezervim/oferta</span><span x-show="lang==='en'" x-cloak>Copywriting help + booking/quote forms</span><span x-show="lang==='de'" x-cloak>Unterstützung bei Texten + Buchungs-/Angebotsformulare</span></li>
+            <li><span x-show="lang==='sq'">SEO lokal + optimizim shpejtësie</span><span x-show="lang==='en'" x-cloak>Local SEO + speed optimization</span><span x-show="lang==='de'" x-cloak>Lokales SEO + Geschwindigkeitsoptimierung</span></li>
+            <li><span x-show="lang==='sq'">Dorëzim 3–4 javë</span><span x-show="lang==='en'" x-cloak>3–4 weeks delivery</span><span x-show="lang==='de'" x-cloak>3–4 Wochen Lieferzeit</span></li>
+            <li><span x-show="lang==='sq'">3 muaj mbështetje</span><span x-show="lang==='en'" x-cloak>3 months of support</span><span x-show="lang==='de'" x-cloak>3 Monate Support</span></li>
+          </ul>
+          <a href="#kujdes" class="btn btn-ghost btn-block" @click.prevent="choosePackage('build', 'Premium')"><span x-show="lang==='sq'">Zgjidh Premium</span><span x-show="lang==='en'" x-cloak>Choose Premium</span><span x-show="lang==='de'" x-cloak>Premium wählen</span></a>
+        </div>
+
+        <!-- E-commerce -->
+        <div class="price-card reveal reveal-4">
+          <div class="price-best"><span x-show="lang==='sq'">Për dyqane gati të shesin online</span><span x-show="lang==='en'" x-cloak>For shops ready to sell online</span><span x-show="lang==='de'" x-cloak>Für Geschäfte, die bereit sind, online zu verkaufen</span></div>
+          <h3>E-commerce</h3>
+          <div class="price-amount">€1.399</div>
+          <ul class="price-features">
+            <li><span x-show="lang==='sq'">Dyqan online + deri 8 faqe përmbajtje</span><span x-show="lang==='en'" x-cloak>Store + up to 8 content pages</span><span x-show="lang==='de'" x-cloak>Shop + bis zu 8 Inhaltsseiten</span></li>
+            <li><span x-show="lang==='sq'">Deri 50 produkte të vendosura nga ne</span><span x-show="lang==='en'" x-cloak>Up to 50 products entered for you</span><span x-show="lang==='de'" x-cloak>Bis zu 50 Produkte für Sie eingetragen</span></li>
+            <li><span x-show="lang==='sq'">Shportë, arkëtim, inventar, porosi</span><span x-show="lang==='en'" x-cloak>Cart, checkout, inventory, orders</span><span x-show="lang==='de'" x-cloak>Warenkorb, Kasse, Lagerbestand, Bestellungen</span></li>
+            <li><span x-show="lang==='sq'">Gateway pagesash (Raiffeisen/ProCredit/TEB) + pagesë në dorëzim</span><span x-show="lang==='en'" x-cloak>Payment gateway (Raiffeisen/ProCredit/TEB) + cash on delivery</span><span x-show="lang==='de'" x-cloak>Zahlungsgateway (Raiffeisen/ProCredit/TEB) + Nachnahme</span></li>
+            <li><span x-show="lang==='sq'">SEO për produkte</span><span x-show="lang==='en'" x-cloak>Product SEO</span><span x-show="lang==='de'" x-cloak>Produkt-SEO</span></li>
+            <li><span x-show="lang==='sq'">Dorëzim 4–6 javë</span><span x-show="lang==='en'" x-cloak>4–6 weeks delivery</span><span x-show="lang==='de'" x-cloak>4–6 Wochen Lieferzeit</span></li>
+            <li><span x-show="lang==='sq'">3 muaj mbështetje + trajnim</span><span x-show="lang==='en'" x-cloak>3 months support + training</span><span x-show="lang==='de'" x-cloak>3 Monate Support + Schulung</span></li>
+          </ul>
+          <a href="#kujdes" class="btn btn-ghost btn-block" @click.prevent="choosePackage('build', 'E-commerce')"><span x-show="lang==='sq'">Zgjidh E-commerce</span><span x-show="lang==='en'" x-cloak>Choose E-commerce</span><span x-show="lang==='de'" x-cloak>E-Commerce wählen</span></a>
+        </div>
+      </div>
+
+      <div class="custom-note reveal">
+        <div>
+          <h4><span x-show="lang==='sq'">Projekt i personalizuar?</span><span x-show="lang==='en'" x-cloak>Custom project?</span><span x-show="lang==='de'" x-cloak>Individuelles Projekt?</span></h4>
+          <p><span x-show="lang==='sq'">Platforma rezervimesh, marketplace, aplikacione web — nga €2.500, me ofertë pas një faze zbulimi të paguar.</span><span x-show="lang==='en'" x-cloak>Booking platforms, marketplaces, web applications — from €2,500, quoted after a paid discovery phase.</span><span x-show="lang==='de'" x-cloak>Buchungsplattformen, Marktplätze, Webanwendungen — ab €2.500, mit Angebot nach einer kostenpflichtigen Analysephase.</span></p>
+        </div>
+        <a href="#kontakt" class="btn btn-ghost btn-sm"><span x-show="lang==='sq'">Diskutojmë projektin</span><span x-show="lang==='en'" x-cloak>Discuss your project</span><span x-show="lang==='de'" x-cloak>Ihr Projekt besprechen</span></a>
+      </div>
+
+      <p class="diy-line reveal">
+        <span x-show="lang==='sq'"><strong>Krahasim:</strong> një abonim Wix/Squarespace kushton ~€16–17/muaj. Paketa Business ju kushton më pak se koston e 2.5 viteve përdorim vetjak — dhe punën e bëjmë ne, në shqip.</span>
+        <span x-show="lang==='en'" x-cloak><strong>For comparison:</strong> a Wix/Squarespace subscription runs ~$16–17/month. Our Business package costs less than 2.5 years of doing it yourself — and we do the work, in Albanian.</span><span x-show="lang==='de'" x-cloak><strong>Zum Vergleich:</strong> Ein Wix/Squarespace-Abo kostet ~16–17 $/Monat. Unser Business-Paket kostet weniger als 2,5 Jahre Selbstbau — und wir übernehmen die Arbeit für Sie.</span>
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ============ CARE PLANS ============ -->
+  <section id="kujdes" class="pad">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="kicker"><span x-show="lang==='sq'">Kujdes mujor</span><span x-show="lang==='en'" x-cloak>Care plans</span><span x-show="lang==='de'" x-cloak>Betreuungspläne</span></span>
+        <h2><span x-show="lang==='sq'">Kujdesemi për faqen tuaj çdo muaj.</span><span x-show="lang==='en'" x-cloak>We take care of your site every month.</span><span x-show="lang==='de'" x-cloak>Wir betreuen Ihre Website jeden Monat.</span></h2>
+        <p><span x-show="lang==='sq'">Hostim, domen, siguri dhe ndryshime — bashkangjitur me çdo blerje.</span><span x-show="lang==='en'" x-cloak>Hosting, domain, security, and edits — attached to every build.</span><span x-show="lang==='de'" x-cloak>Hosting, Domain, Sicherheit und Änderungen — bei jedem Paket dabei.</span></p>
+      </div>
+
+      <div class="care-grid">
+        <div class="price-card reveal reveal-1">
+          <div class="price-best"><span x-show="lang==='sq'">Ideale për faqe Starter</span><span x-show="lang==='en'" x-cloak>Best for Starter sites</span><span x-show="lang==='de'" x-cloak>Ideal für Starter-Websites</span></div>
+          <h3><span x-show="lang==='sq'">Kujdes Bazë</span><span x-show="lang==='en'" x-cloak>Care Basic</span><span x-show="lang==='de'" x-cloak>Care Basic</span></h3>
+          <div class="price-amount">€29<span> /<span x-show="lang==='sq'">muaj</span><span x-show="lang==='en'" x-cloak>mo</span><span x-show="lang==='de'" x-cloak>Mon.</span></span></div>
+          <ul class="price-features">
+            <li><span x-show="lang==='sq'">Hostim + rinovim domeni</span><span x-show="lang==='en'" x-cloak>Hosting + domain renewal</span><span x-show="lang==='de'" x-cloak>Hosting + Domain-Verlängerung</span></li>
+            <li><span x-show="lang==='sq'">Certifikatë SSL</span><span x-show="lang==='en'" x-cloak>SSL certificate</span><span x-show="lang==='de'" x-cloak>SSL-Zertifikat</span></li>
+            <li><span x-show="lang==='sq'">Backup javor</span><span x-show="lang==='en'" x-cloak>Weekly backups</span><span x-show="lang==='de'" x-cloak>Wöchentliche Backups</span></li>
+            <li><span x-show="lang==='sq'">Përditësime sigurie mujore</span><span x-show="lang==='en'" x-cloak>Monthly security updates</span><span x-show="lang==='de'" x-cloak>Monatliche Sicherheitsupdates</span></li>
+            <li><span x-show="lang==='sq'">30 min/muaj ndryshime përmbajtje</span><span x-show="lang==='en'" x-cloak>30 min/month content edits</span><span x-show="lang==='de'" x-cloak>30 Min./Monat Inhaltsänderungen</span></li>
+            <li><span x-show="lang==='sq'">Mbështetje me email</span><span x-show="lang==='en'" x-cloak>Email support</span><span x-show="lang==='de'" x-cloak>E-Mail-Support</span></li>
+          </ul>
+          <a href="#kontakt" class="btn btn-ghost btn-block" @click="choosePackage('care', 'Kujdes Bazë', 'Care Basic')"><span x-show="lang==='sq'">Zgjidh Bazë</span><span x-show="lang==='en'" x-cloak>Choose Basic</span><span x-show="lang==='de'" x-cloak>Basic wählen</span></a>
+        </div>
+
+        <div class="price-card featured reveal reveal-2">
+          <span class="badge"><span x-show="lang==='sq'">Më e kërkuara</span><span x-show="lang==='en'" x-cloak>Most popular</span><span x-show="lang==='de'" x-cloak>Am beliebtesten</span></span>
+          <div class="price-best"><span x-show="lang==='sq'">Ideale për faqe Business/Premium</span><span x-show="lang==='en'" x-cloak>Best for Business/Premium sites</span><span x-show="lang==='de'" x-cloak>Ideal für Business-/Premium-Websites</span></div>
+          <h3><span x-show="lang==='sq'">Kujdes Standard</span><span x-show="lang==='en'" x-cloak>Care Standard</span><span x-show="lang==='de'" x-cloak>Care Standard</span></h3>
+          <div class="price-amount">€59<span> /<span x-show="lang==='sq'">muaj</span><span x-show="lang==='en'" x-cloak>mo</span><span x-show="lang==='de'" x-cloak>Mon.</span></span></div>
+          <ul class="price-features">
+            <li><span x-show="lang==='sq'">Gjithçka nga Bazë, plus:</span><span x-show="lang==='en'" x-cloak>Everything in Basic, plus:</span><span x-show="lang==='de'" x-cloak>Alles aus Basic, plus:</span></li>
+            <li><span x-show="lang==='sq'">Backup ditor</span><span x-show="lang==='en'" x-cloak>Daily backups</span><span x-show="lang==='de'" x-cloak>Tägliche Backups</span></li>
+            <li><span x-show="lang==='sq'">Përditësime javore</span><span x-show="lang==='en'" x-cloak>Weekly updates</span><span x-show="lang==='de'" x-cloak>Wöchentliche Updates</span></li>
+            <li><span x-show="lang==='sq'">2 orë/muaj ndryshime përmbajtje</span><span x-show="lang==='en'" x-cloak>2 hrs/month content edits</span><span x-show="lang==='de'" x-cloak>2 Std./Monat Inhaltsänderungen</span></li>
+            <li><span x-show="lang==='sq'">Raport mujor</span><span x-show="lang==='en'" x-cloak>Monthly report</span><span x-show="lang==='de'" x-cloak>Monatlicher Bericht</span></li>
+            <li><span x-show="lang==='sq'">Email + WhatsApp</span><span x-show="lang==='en'" x-cloak>Email + WhatsApp support</span><span x-show="lang==='de'" x-cloak>E-Mail- + WhatsApp-Support</span></li>
+          </ul>
+          <a href="#kontakt" class="btn btn-primary btn-block" @click="choosePackage('care', 'Kujdes Standard', 'Care Standard')"><span x-show="lang==='sq'">Zgjidh Standard</span><span x-show="lang==='en'" x-cloak>Choose Standard</span><span x-show="lang==='de'" x-cloak>Standard wählen</span></a>
+        </div>
+
+        <div class="price-card reveal reveal-3">
+          <div class="price-best"><span x-show="lang==='sq'">Ideale për dyqane online</span><span x-show="lang==='en'" x-cloak>Best for e-commerce stores</span><span x-show="lang==='de'" x-cloak>Ideal für Online-Shops</span></div>
+          <h3><span x-show="lang==='sq'">Kujdes Premium</span><span x-show="lang==='en'" x-cloak>Care Premium</span><span x-show="lang==='de'" x-cloak>Care Premium</span></h3>
+          <div class="price-amount">€99<span> /<span x-show="lang==='sq'">muaj</span><span x-show="lang==='en'" x-cloak>mo</span><span x-show="lang==='de'" x-cloak>Mon.</span></span></div>
+          <ul class="price-features">
+            <li><span x-show="lang==='sq'">Gjithçka nga Standard, plus:</span><span x-show="lang==='en'" x-cloak>Everything in Standard, plus:</span><span x-show="lang==='de'" x-cloak>Alles aus Standard, plus:</span></li>
+            <li><span x-show="lang==='sq'">Backup ditor + rikthim sipas kërkesës</span><span x-show="lang==='en'" x-cloak>Daily backups + on-demand restore</span><span x-show="lang==='de'" x-cloak>Tägliche Backups + Wiederherstellung auf Anfrage</span></li>
+            <li><span x-show="lang==='sq'">Monitorim sigurie</span><span x-show="lang==='en'" x-cloak>Security monitoring</span><span x-show="lang==='de'" x-cloak>Sicherheitsüberwachung</span></li>
+            <li><span x-show="lang==='sq'">5 orë/muaj ndryshime & produkte</span><span x-show="lang==='en'" x-cloak>5 hrs/month edits & products</span><span x-show="lang==='de'" x-cloak>5 Std./Monat Änderungen & Produkte</span></li>
+            <li><span x-show="lang==='sq'">Foto e renditjes SEO</span><span x-show="lang==='en'" x-cloak>SEO ranking snapshot</span><span x-show="lang==='de'" x-cloak>SEO-Ranking-Bericht</span></li>
+            <li><span x-show="lang==='sq'">Telefon, përgjigje brenda ditës</span><span x-show="lang==='en'" x-cloak>Phone, same-day response</span><span x-show="lang==='de'" x-cloak>Telefon, Antwort am selben Tag</span></li>
+          </ul>
+          <a href="#kontakt" class="btn btn-ghost btn-block" @click="choosePackage('care', 'Kujdes Premium', 'Care Premium')"><span x-show="lang==='sq'">Zgjidh Premium</span><span x-show="lang==='en'" x-cloak>Choose Premium</span><span x-show="lang==='de'" x-cloak>Premium wählen</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="kontakt" class="pad">
+    <div class="wrap">
+      <div class="contact-panel reveal">
+        <div>
+          <span class="kicker"><span x-show="lang==='sq'">Kontakt</span><span x-show="lang==='en'" x-cloak>Contact</span><span x-show="lang==='de'" x-cloak>Kontakt</span></span>
+          <h2><span x-show="lang==='sq'">Gati të digjitalizoni biznesin tuaj?</span><span x-show="lang==='en'" x-cloak>Ready to take your business digital?</span><span x-show="lang==='de'" x-cloak>Bereit, Ihr Unternehmen digital zu machen?</span></h2>
+          <p><span x-show="lang==='sq'">Na shkruani pak fjalë për biznesin tuaj — përgjigjemi brenda 24 orëve.</span><span x-show="lang==='en'" x-cloak>Tell us a bit about your business — we'll reply within 24 hours.</span><span x-show="lang==='de'" x-cloak>Erzählen Sie uns kurz von Ihrem Unternehmen — wir antworten innerhalb von 24 Stunden.</span></p>
+
+          <div class="contact-direct">
+            <div>
+              <span class="label"><span x-show="lang==='sq'">Email</span><span x-show="lang==='en'" x-cloak>Email</span><span x-show="lang==='de'" x-cloak>E-Mail</span></span>
+              <a href="mailto:kontakt@programerat.com">kontakt@programerat.com</a>
+            </div>
+            <div>
+              <span class="label"><span x-show="lang==='sq'">Telefon</span><span x-show="lang==='en'" x-cloak>Phone</span><span x-show="lang==='de'" x-cloak>Telefon</span></span>
+              <a href="tel:+38343844023">+383 43 844 023</a>
+            </div>
+            <div>
+              <span class="label">WhatsApp</span>
+              <a href="https://wa.me/38343844023" target="_blank" rel="noopener">+383 43 844 023</a>
+            </div>
+            <div>
+              <span class="label"><span x-show="lang==='sq'">Lokacioni</span><span x-show="lang==='en'" x-cloak>Location</span><span x-show="lang==='de'" x-cloak>Standort</span></span>
+              <span style="font-family:var(--display); font-size:15px;">Prizren, Kosovë</span>
+            </div>
+          </div>
+
+          <button type="button" class="booking-cta booking-cta-secondary" @click="openBooking()">
+            <span class="booking-cta-text">
+              <strong><span x-show="lang==='sq'">Ose rezervoni një thirrje falas</span><span x-show="lang==='en'" x-cloak>Or book a free call</span><span x-show="lang==='de'" x-cloak>Oder kostenloses Gespräch buchen</span></strong>
+              <span><span x-show="lang==='sq'">30 minuta, pa detyrime</span><span x-show="lang==='en'" x-cloak>30 minutes, no commitment</span><span x-show="lang==='de'" x-cloak>30 Minuten, unverbindlich</span></span>
+            </span>
+            <span class="booking-cta-arrow">→</span>
+          </button>
+        </div>
+
+        <form
+          class="contact-form"
+          x-data="{ status: 'idle' }"
+          action="https://formspree.io/f/mqerpeqo"
+          method="POST"
+          @submit.prevent="
+            const fd = new FormData($el);
+            let waText = `Përshëndetje! Jam ${fd.get('name') || ''}`;
+            if (fd.get('business')) waText += ` nga *${fd.get('business')}*`;
+            waText += '.';
+            const waMsg = (fd.get('message') || '').replace(/^Përshëndetje!\s*/, '');
+            if (waMsg) waText += `\n\n${waMsg}`;
+            if (fd.get('email')) waText += `\n\nEmail: ${fd.get('email')}`;
+            window.open('https://wa.me/38343844023?text=' + encodeURIComponent(waText), '_blank', 'noopener');
+            status = 'sending';
+            fetch($el.action, { method:'POST', body: fd, headers:{ 'Accept':'application/json' } })
+              .then(r => { status = r.ok ? 'success' : 'error'; if (r.ok) { $el.reset(); selectedPackage=''; selectedBuild=''; selectedCare=''; selectedBuildPrice=''; selectedCarePrice=''; message=''; } })
+              .catch(() => status = 'error')
+          "
+        >
+          <template x-if="status !== 'success'">
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <input type="hidden" name="_subject" value="Kërkesë e re nga programerat.com">
+              <input type="hidden" name="package" :value="selectedPackage">
+              <div class="selection-ledger" x-show="selectedBuild || selectedCare" x-cloak>
+                <div class="sl-head">
+                  <span class="sl-head-dot"></span>
+                  <span x-show="lang==='sq'">Zgjedhja juaj</span><span x-show="lang==='en'" x-cloak>Your selection</span><span x-show="lang==='de'" x-cloak>Ihre Auswahl</span>
+                </div>
+                <div class="sl-row" x-show="selectedBuild" x-cloak x-transition:enter="sl-enter" x-transition:enter-start="sl-enter-start" x-transition:enter-end="sl-enter-end">
+                  <span class="sl-dot sl-dot-build"></span>
+                  <span class="sl-name" x-text="selectedBuild"></span>
+                  <span class="sl-price" x-text="selectedBuildPrice"></span>
+                  <button type="button" class="sl-remove" @click="removeBuild()" aria-label="Remove">×</button>
+                </div>
+                <div class="sl-row" x-show="selectedCare" x-cloak x-transition:enter="sl-enter" x-transition:enter-start="sl-enter-start" x-transition:enter-end="sl-enter-end">
+                  <span class="sl-dot sl-dot-care"></span>
+                  <span class="sl-name" x-text="selectedCare"></span>
+                  <span class="sl-price" x-text="selectedCarePrice + careSuffix"></span>
+                  <button type="button" class="sl-remove" @click="removeCare()" aria-label="Remove">×</button>
+                </div>
+                <div class="sl-total" x-show="selectedBuild && selectedCare" x-cloak>
+                  <span x-show="lang==='sq'">Sot</span><span x-show="lang==='en'" x-cloak>Today</span><span x-show="lang==='de'" x-cloak>Heute</span>
+                  <strong x-text="selectedBuildPrice"></strong>
+                  <span class="sl-total-sep">·</span>
+                  <span x-show="lang==='sq'">pastaj</span><span x-show="lang==='en'" x-cloak>then</span><span x-show="lang==='de'" x-cloak>dann</span>
+                  <strong x-text="selectedCarePrice + careSuffix"></strong>
+                </div>
+              </div>
+              <input type="text" name="name" :placeholder="lang==='sq' ? 'Emri juaj' : 'Your name'" required :disabled="status==='sending'">
+              <input type="email" name="email" :placeholder="lang==='sq' ? 'Email' : 'Email'" required :disabled="status==='sending'">
+              <input type="text" name="business" :placeholder="lang==='sq' ? 'Emri i biznesit' : 'Business name'" :disabled="status==='sending'">
+              <textarea name="message" x-model="message" :placeholder="lang==='sq' ? 'Më tregoni pak për projektin tuaj...' : 'Tell us about your project...'" required :disabled="status==='sending'"></textarea>
+              <button type="submit" class="btn btn-primary btn-block" :disabled="status==='sending'">
+                <span x-show="status!=='sending'"><span x-show="lang==='sq'">Dërgo mesazhin</span><span x-show="lang==='en'" x-cloak>Send message</span><span x-show="lang==='de'" x-cloak>Nachricht senden</span></span>
+                <span x-show="status==='sending'" style="display:inline-flex; align-items:center; gap:8px;">
+                  <span class="btn-pulse"><span></span><span></span><span></span></span>
+                  <span x-show="lang==='sq'">Duke dërguar…</span><span x-show="lang==='en'" x-cloak>Sending…</span><span x-show="lang==='de'" x-cloak>Wird gesendet…</span>
+                </span>
+              </button>
+              <p style="color:var(--text-faint); font-size:12.5px; margin-top:-2px;">
+                <span x-show="lang==='sq'">Në dërgim hapet edhe WhatsApp me mesazhin gati — thjesht shtypni "Send" atje.</span>
+                <span x-show="lang==='en'" x-cloak>Submitting also opens WhatsApp with your message ready — just hit "Send" there.</span><span x-show="lang==='de'" x-cloak>Beim Senden öffnet sich auch WhatsApp mit Ihrer fertigen Nachricht — dort einfach auf „Senden" tippen.</span>
+              </p>
+              <p x-show="status==='error'" style="color:#fb7185; font-size:13.5px; margin-top:2px;">
+                <span x-show="lang==='sq'">Diçka shkoi keq. Provoni përsëri ose na shkruani direkt te</span>
+                <span x-show="lang==='en'" x-cloak>Something went wrong. Try again or email us directly at</span><span x-show="lang==='de'" x-cloak>Etwas ist schiefgelaufen. Versuchen Sie es erneut oder schreiben Sie uns direkt an</span>
+                kontakt@programerat.com.
+              </p>
+            </div>
+          </template>
+          <template x-if="status === 'success'">
+            <div style="text-align:center; padding:30px 10px;">
+              <p style="font-family:var(--display); font-size:18px; margin-bottom:8px;">
+                <span x-show="lang==='sq'">Faleminderit!</span><span x-show="lang==='en'" x-cloak>Thank you!</span><span x-show="lang==='de'" x-cloak>Vielen Dank!</span>
+              </p>
+              <p style="color:var(--text-dim); font-size:14.5px;">
+                <span x-show="lang==='sq'">Mesazhi u dërgua, dhe në tab-in tjetër WhatsApp e ka gati — mos harroni ta dërgoni edhe atje. Do t'ju përgjigjemi brenda 24 orëve.</span>
+                <span x-show="lang==='en'" x-cloak>Your message is in, and WhatsApp is open in another tab with it ready — don't forget to hit send there too. We'll reply within 24 hours.</span><span x-show="lang==='de'" x-cloak>Ihre Nachricht ist eingegangen, und WhatsApp ist in einem weiteren Tab mit der fertigen Nachricht geöffnet — bitte auch dort senden. Wir antworten innerhalb von 24 Stunden.</span>
+              </p>
+            </div>
+          </template>
+        </form>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <a href="index.html" class="brand"><img src="assets/logo.png" alt="Programerat"> Programerat</a>
+      <span class="meta">© 2026 Programerat · <span x-show="lang==='sq'">Prizren, Kosovë</span><span x-show="lang==='en'" x-cloak>Prizren, Kosovo</span><span x-show="lang==='de'" x-cloak>Prizren, Kosovo</span></span>
+      <div class="footer-right">
+        <div class="lang-toggle lang-toggle-footer" :class="lang==='en' ? 'is-en' : (lang==='de' ? 'is-de' : '')">
+          <span class="lt-slide"></span>
+          <button :class="lang==='sq' && 'active'" @click="lang='sq'" aria-label="Shqip" title="Shqip">🇦🇱</button>
+          <button :class="lang==='en' && 'active'" @click="lang='en'" aria-label="English" title="English">🇬🇧</button>
+          <button :class="lang==='de' && 'active'" @click="lang='de'" aria-label="Deutsch" title="Deutsch">🇩🇪</button>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/programerat" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/programerat" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2.72 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.22.6 1.77 1.15.55.55.9 1.11 1.15 1.77.25.64.42 1.37.47 2.43.05 1.06.06 1.4.06 4.12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43-.26.66-.6 1.22-1.15 1.77-.55.55-1.11.9-1.77 1.15-.64.25-1.37.42-2.43.47-1.06.05-1.4.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47-.66-.26-1.22-.6-1.77-1.15-.55-.55-.9-1.11-1.15-1.77-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.72 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.22 1.15-1.77.55-.55 1.11-.9 1.77-1.15.64-.25 1.37-.42 2.43-.47C8.94 2.01 9.28 2 12 2zm0 1.8c-2.67 0-2.99.01-4.04.06-.87.04-1.34.18-1.65.3-.42.16-.71.35-1.02.66-.31.31-.5.6-.66 1.02-.12.31-.26.78-.3 1.65C4.28 8.5 4.27 8.82 4.27 12s.01 3.5.06 4.51c.04.87.18 1.34.3 1.65.16.42.35.71.66 1.02.31.31.6.5 1.02.66.31.12.78.26 1.65.3 1.05.05 1.37.06 4.04.06s2.99-.01 4.04-.06c.87-.04 1.34-.18 1.65-.3.42-.16.71-.35 1.02-.66.31-.31.5-.6.66-1.02.12-.31.26-.78.3-1.65.05-1.01.06-1.33.06-4.51s-.01-3.5-.06-4.51c-.04-.87-.18-1.34-.3-1.65-.16-.42-.35-.71-.66-1.02-.31-.31-.6-.5-1.02-.66-.31-.12-.78-.26-1.65-.3C14.99 3.81 14.67 3.8 12 3.8zm0 3.05a5.15 5.15 0 110 10.3 5.15 5.15 0 010-10.3zm0 1.8a3.35 3.35 0 100 6.7 3.35 3.35 0 000-6.7zm5.35-2a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg>
+          </a>
+          <a href="https://wa.me/38343844023" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.29-.76.95-.93 1.14-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.77-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.51-.07-.15-.66-1.59-.91-2.18-.24-.57-.48-.5-.66-.51-.17-.01-.37-.01-.56-.01-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.43s1.05 2.82 1.19 3.01c.15.2 2.06 3.14 4.99 4.4.7.3 1.24.48 1.67.61.7.22 1.34.19 1.84.12.56-.08 1.73-.71 1.97-1.39.24-.68.24-1.27.17-1.39-.07-.12-.26-.2-.55-.34z"/><path d="M12 2C6.48 2 2 6.48 2 12c0 1.98.58 3.83 1.58 5.39L2 22l4.75-1.53A9.96 9.96 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.2c-1.72 0-3.32-.5-4.67-1.36l-.34-.21-3.05.98.99-2.98-.22-.35A8.18 8.18 0 013.8 12c0-4.53 3.68-8.2 8.2-8.2s8.2 3.68 8.2 8.2-3.67 8.2-8.2 8.2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOAT BUTTON ============ -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/38343844023?text=P%C3%ABrshendetje%2C%20jam%20i%2Fe%20interesuar%20p%C3%ABr%20nj%C3%AB%20website."
+    target="_blank"
+    rel="noopener"
+    aria-label="Kontaktoni në WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.29-.76.95-.93 1.14-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.77-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.51-.07-.15-.66-1.59-.91-2.18-.24-.57-.48-.5-.66-.51-.17-.01-.37-.01-.56-.01-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.43s1.05 2.82 1.19 3.01c.15.2 2.06 3.14 4.99 4.4.7.3 1.24.48 1.67.61.7.22 1.34.19 1.84.12.56-.08 1.73-.71 1.97-1.39.24-.68.24-1.27.17-1.39-.07-.12-.26-.2-.55-.34z"/><path d="M12 2C6.48 2 2 6.48 2 12c0 1.98.58 3.83 1.58 5.39L2 22l4.75-1.53A9.96 9.96 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.2c-1.72 0-3.32-.5-4.67-1.36l-.34-.21-3.05.98.99-2.98-.22-.35A8.18 8.18 0 013.8 12c0-4.53 3.68-8.2 8.2-8.2s8.2 3.68 8.2 8.2-3.67 8.2-8.2 8.2z"/></svg>
+  </a>
+
+  <!-- ============ COOKIE CONSENT BANNER ============ -->
+  <div
+    class="consent-banner"
+    x-data="{ visible: !localStorage.getItem('programerat_consent') }"
+    x-show="visible"
+    x-cloak
+    x-transition
+    role="dialog"
+    aria-live="polite"
+    aria-label="Cookie consent"
+  >
+    <div class="consent-text">
+      <strong><span x-show="lang==='sq'">Ne përdorim cookies</span><span x-show="lang==='en'" x-cloak>We use cookies</span><span x-show="lang==='de'" x-cloak>Wir verwenden Cookies</span></strong>
+      <span x-show="lang==='sq'">Përdorim cookies analitike (Google Analytics) për të kuptuar si përdoret faqja dhe për ta përmirësuar atë. Të dhënat nuk përdoren për reklama personale pa lejen tuaj.</span>
+      <span x-show="lang==='en'" x-cloak>We use analytics cookies (Google Analytics) to understand how the site is used and improve it. Your data isn't used for personalized ads without your consent.</span><span x-show="lang==='de'" x-cloak>Wir verwenden Analyse-Cookies (Google Analytics), um zu verstehen, wie die Website genutzt wird, und um sie zu verbessern. Ihre Daten werden ohne Ihre Zustimmung nicht für personalisierte Werbung verwendet.</span>
+    </div>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-ghost btn-sm" @click="
+        localStorage.setItem('programerat_consent', 'denied');
+        visible = false;
+      ">
+        <span x-show="lang==='sq'">Refuzo</span><span x-show="lang==='en'" x-cloak>Reject</span><span x-show="lang==='de'" x-cloak>Ablehnen</span>
+      </button>
+      <button type="button" class="btn btn-primary btn-sm" @click="
+        localStorage.setItem('programerat_consent', 'granted');
+        if (window.gtag) {
+          gtag('consent', 'update', {
+            ad_storage: 'granted',
+            ad_user_data: 'granted',
+            ad_personalization: 'granted',
+            analytics_storage: 'granted'
+          });
+        }
+        visible = false;
+      ">
+        <span x-show="lang==='sq'">Prano</span><span x-show="lang==='en'" x-cloak>Accept</span><span x-show="lang==='de'" x-cloak>Akzeptieren</span>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // header gains weight once content sits behind it; hero-bg layers drift at a
+    // fraction of scroll speed (grid slower, aurora slightly faster) for depth,
+    // capped so the effect stays a hint rather than a parallax showpiece
+    const headerEl = document.querySelector('header');
+    const heroGrid = document.querySelector('.hero-bg .grid');
+    const heroAurora = document.querySelector('.hero-bg .aurora');
+    if (headerEl) {
+      const onScroll = () => {
+        headerEl.classList.toggle('scrolled', window.scrollY > 24);
+        if (heroGrid) heroGrid.style.transform = `translateY(${Math.min(window.scrollY * 0.12, 50)}px)`;
+        if (heroAurora) heroAurora.style.transform = `translateY(${Math.min(window.scrollY * 0.2, 80)}px)`;
+      };
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+
+    // nav coordinate indicator — one shared marker that slides to the hovered link,
+    // or to whichever section is currently in view when the cursor isn't on the nav
+    const navLinksEl = document.getElementById('navLinks');
+    const navIndicator = document.getElementById('navIndicator');
+    const navIdx = document.getElementById('navIdx');
+    if (navLinksEl && navIndicator) {
+      const navAnchors = Array.from(navLinksEl.querySelectorAll('a'));
+      let activeAnchor = null;
+
+      // hover moves are a calm glide; scroll-driven moves snap with a spring —
+      // the asymmetry reads as "instrument locking onto a target" vs. idle tracking.
+      const moveIndicatorTo = (a, { hover = false } = {}) => {
+        if (!a) { navIndicator.classList.remove('visible'); return; }
+        const linkRect = a.getBoundingClientRect();
+        const parentRect = navLinksEl.getBoundingClientRect();
+        navIndicator.classList.toggle('hovering', hover);
+        navIndicator.style.width = linkRect.width + 'px';
+        navIndicator.style.transform = `translateX(${linkRect.left - parentRect.left}px)`;
+        navIndicator.classList.add('visible');
+        if (navIdx) navIdx.textContent = String(navAnchors.indexOf(a) + 1).padStart(2, '0');
+      };
+
+      navAnchors.forEach(a => {
+        a.addEventListener('mouseenter', () => moveIndicatorTo(a, { hover: true }));
+      });
+      navLinksEl.addEventListener('mouseleave', () => moveIndicatorTo(activeAnchor, { hover: true }));
+
+      const sectionIds = navAnchors.map(a => a.dataset.section);
+      const sectionEls = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+      const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const match = navAnchors.find(a => a.dataset.section === entry.target.id);
+            if (match) {
+              navAnchors.forEach(a => a.classList.remove('active'));
+              match.classList.add('active');
+              activeAnchor = match;
+              moveIndicatorTo(match);
+            }
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+      sectionEls.forEach(el => sectionObserver.observe(el));
+
+      window.addEventListener('resize', () => moveIndicatorTo(activeAnchor));
+    }
+
+  </script>
+</body>
+</html>
