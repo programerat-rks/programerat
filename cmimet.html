@@ -724,10 +724,12 @@
   .custom-note h4{ font-family: var(--display); font-size:16px; margin-bottom:6px; }
   .custom-note p{ color: var(--text-dim); font-size: 14px; max-width: 520px; }
 
-  .diy-line{
-    text-align:center; margin-top: 34px; font-size: 14px; color: var(--text-faint);
+  .build-terms{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
+    gap:26px; margin-top:34px; border-top:1px solid var(--line-strong); padding-top:28px;
   }
-  .diy-line strong{ color: var(--text-dim); }
+  .build-terms h3{ font:600 17px/1.35 var(--display); margin-bottom:8px; }
+  .build-terms p{ color:var(--text-dim); font-size:15px; line-height:1.65; }
 
   /* ---------- care plans ---------- */
   .care-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap:20px; }
@@ -1348,7 +1350,7 @@
       <div class="section-head center reveal">
         <span class="kicker"><span x-show="lang==='sq'">Çmimet</span><span x-show="lang==='en'" x-cloak>Pricing</span><span x-show="lang==='de'" x-cloak>Preise</span></span>
         <h2><span x-show="lang==='sq'">Çmime transparente, pa surpriza.</span><span x-show="lang==='en'" x-cloak>Transparent pricing. No surprises.</span><span x-show="lang==='de'" x-cloak>Transparente Preise. Keine Überraschungen.</span></h2>
-        <p><span x-show="lang==='sq'">Katër paketa fikse ndërtimi — çdo gjë e listuar, asgjë e fshehur.</span><span x-show="lang==='en'" x-cloak>Four fixed build packages — everything listed, nothing hidden.</span><span x-show="lang==='de'" x-cloak>Vier feste Baupakete — alles aufgelistet, nichts versteckt.</span></p>
+        <p><span x-show="lang==='sq'">Çmimet vlejnë për krijimin e faqes. Mirëmbajtja mujore është sipas dëshirës. Në ofertë shihni koston e plotë të vitit të parë dhe çmimin e rinovimit të domenit dhe hostimit.</span><span x-show="lang==='en'" x-cloak>These are one-time build prices. Monthly care is optional. Your quote shows the full first-year cost and the renewal price for domain and hosting.</span><span x-show="lang==='de'" x-cloak>Die Preise gelten einmalig für die Erstellung der Website. Die monatliche Betreuung ist optional. Im Angebot stehen die Gesamtkosten für das erste Jahr und die Verlängerungskosten für Domain und Hosting.</span></p>
       </div>
 
       <div class="ratio-ledger reveal">
@@ -1460,10 +1462,14 @@
         <a href="#kontakt" class="btn btn-ghost btn-sm"><span x-show="lang==='sq'">Diskutojmë projektin</span><span x-show="lang==='en'" x-cloak>Discuss your project</span><span x-show="lang==='de'" x-cloak>Ihr Projekt besprechen</span></a>
       </div>
 
-      <p class="diy-line reveal">
-        <span x-show="lang==='sq'"><strong>Krahasim:</strong> një abonim Wix/Squarespace kushton ~€16–17/muaj. Paketa Business ju kushton më pak se koston e 2.5 viteve përdorim vetjak — dhe punën e bëjmë ne, në shqip.</span>
-        <span x-show="lang==='en'" x-cloak><strong>For comparison:</strong> a Wix/Squarespace subscription runs ~$16–17/month. Our Business package costs less than 2.5 years of doing it yourself — and we do the work, in Albanian.</span><span x-show="lang==='de'" x-cloak><strong>Zum Vergleich:</strong> Ein Wix/Squarespace-Abo kostet ~16–17 $/Monat. Unser Business-Paket kostet weniger als 2,5 Jahre Selbstbau — und wir übernehmen die Arbeit für Sie.</span>
-      </p>
+      <div class="build-terms reveal">
+        <div><h3><span x-show="lang==='sq'">Domeni dhe hostimi</span><span x-show="lang==='en'" x-cloak>Domain and hosting</span><span x-show="lang==='de'" x-cloak>Domain und Hosting</span></h3>
+          <p><span x-show="lang==='sq'">Domenin dhe hostimin i regjistrojmë në emrin tuaj. Para se të fillojmë, në ofertë tregojmë çfarë përfshin paketa, sa paguani gjithsej vitin e parë dhe sa kushton rinovimi vjetor. Mirëmbajtja mujore është sipas dëshirës.</span><span x-show="lang==='en'" x-cloak>We register the domain and hosting in your name. Before work starts, your quote lists what the package includes, your first-year total and the annual renewal cost. Monthly care is optional.</span><span x-show="lang==='de'" x-cloak>Wir registrieren Domain und Hosting auf Ihren Namen. Vor Projektbeginn sehen Sie im Angebot, was im Paket enthalten ist, wie viel Sie im ersten Jahr insgesamt zahlen und was die jährliche Verlängerung kostet. Die monatliche Betreuung ist optional.</span></p></div>
+        <div><h3><span x-show="lang==='sq'">Kur paguani?</span><span x-show="lang==='en'" x-cloak>When do you pay?</span><span x-show="lang==='de'" x-cloak>Wann zahlen Sie?</span></h3>
+          <p><span x-show="lang==='sq'">Për Starter, Business dhe Premium paguani 50% në fillim dhe 50% kur publikohet faqja. Për dyqanet dhe projektet e personalizuara paguani në tri këste prej 40%, 40% dhe 20%. Afatet i caktojmë me shkrim. Këstin e fundit e paguani në ditën e publikimit.</span><span x-show="lang==='en'" x-cloak>For Starter, Business and Premium, you pay 50% upfront and 50% at launch. For stores and custom projects, you pay in three instalments of 40%, 40% and 20%. We agree on the schedule in writing. The last instalment is due at launch.</span><span x-show="lang==='de'" x-cloak>Bei Starter, Business und Premium zahlen Sie 50 % zu Beginn und 50 % bei Veröffentlichung. Für Online-Shops und individuelle Projekte zahlen Sie in drei Raten von 40 %, 40 % und 20 %. Wir halten die Termine schriftlich fest. Die letzte Rate ist bei Veröffentlichung fällig.</span></p></div>
+        <div><h3><span x-show="lang==='sq'">Sa raunde ndryshimesh përfshihen?</span><span x-show="lang==='en'" x-cloak>How many rounds of revisions are included?</span><span x-show="lang==='de'" x-cloak>Wie viele Korrekturrunden sind enthalten?</span></h3>
+          <p><span x-show="lang==='sq'">Çmimi përfshin dy raunde ndryshimesh brenda punës së rënë dakord. Në secilin raund na dërgoni të gjitha vërejtjet së bashku. Çdo raund shtesë kushton €35.</span><span x-show="lang==='en'" x-cloak>The price includes two rounds of revisions within the agreed scope. Send all your feedback together for each round. Each additional round costs €35.</span><span x-show="lang==='de'" x-cloak>Im vereinbarten Leistungsumfang sind zwei Korrekturrunden enthalten. Schicken Sie uns Ihre Änderungswünsche für jede Runde gesammelt. Jede weitere Runde kostet 35 €.</span></p></div>
+      </div>
     </div>
   </section>
 
@@ -1475,7 +1481,7 @@
       <div class="section-head center reveal">
         <span class="kicker"><span x-show="lang==='sq'">Kujdes mujor</span><span x-show="lang==='en'" x-cloak>Care plans</span><span x-show="lang==='de'" x-cloak>Betreuungspläne</span></span>
         <h2><span x-show="lang==='sq'">Kujdesemi për faqen tuaj çdo muaj.</span><span x-show="lang==='en'" x-cloak>We take care of your site every month.</span><span x-show="lang==='de'" x-cloak>Wir betreuen Ihre Website jeden Monat.</span></h2>
-        <p><span x-show="lang==='sq'">Hostim, domen, siguri dhe ndryshime — bashkangjitur me çdo blerje.</span><span x-show="lang==='en'" x-cloak>Hosting, domain, security, and edits — attached to every build.</span><span x-show="lang==='de'" x-cloak>Hosting, Domain, Sicherheit und Änderungen — bei jedem Paket dabei.</span></p>
+        <p><span x-show="lang==='sq'">Nëse dëshironi të kujdesemi ne për faqen pas publikimit, zgjidhni një plan mujor. Të gjitha planet përfshijnë hostimin dhe rinovimin e domenit.</span><span x-show="lang==='en'" x-cloak>If you’d like us to look after your site after launch, choose a monthly plan. All plans include hosting and domain renewal.</span><span x-show="lang==='de'" x-cloak>Wenn wir Ihre Website nach der Veröffentlichung betreuen sollen, wählen Sie einen monatlichen Tarif. Alle Tarife enthalten Hosting und Domainverlängerung.</span></p>
       </div>
 
       <div class="care-grid">
