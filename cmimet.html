@@ -62,6 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="assets/language.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 <script type="application/ld+json">
 {
@@ -1052,11 +1053,12 @@
 </style>
 </head>
 <body x-data="{
-    lang: 'sq',
+    lang: pageLanguage(),
     mobileOpen: false,
-    selectedPackage: '',
+    get selectedPackage() { return [this.selectedBuild, this.selectedCare].filter(Boolean).join(' + '); },
     selectedBuild: '',
-    selectedCare: '',
+    carePlan: null,
+    get selectedCare() { return this.carePlan?.[this.lang] || ''; },
     selectedBuildPrice: '',
     selectedCarePrice: '',
     buildPriceMap: { 'Starter':'€249', 'Business':'€499', 'Premium':'€899', 'E-commerce':'€1.399' },
@@ -1064,45 +1066,37 @@
     get careSuffix() {
       return this.lang === 'sq' ? '/muaj' : (this.lang === 'de' ? '/Mon.' : '/mo');
     },
-    message: '',
+    customMessage: null,
+    get enquiry() {
+      if (!this.selectedPackage) return '';
+      const b = this.selectedBuild, c = this.selectedCare;
+      if (this.lang === 'de') return 'Hallo! Ich interessiere mich für ' + (b ? 'das Paket ' + b : '') + (b && c ? ' mit ' : '') + c + '.';
+      if (this.lang === 'en') return 'Hello! I am interested in ' + (b ? 'the ' + b + ' package' : '') + (b && c ? ' with ' : '') + c + '.';
+      return 'Përshëndetje! Më intereson ' + (b ? 'paketa ' + b : '') + (b && c ? ' me ' : '') + c + '.';
+    },
+    get whatsappUrl() {
+      const greeting = {sq:'Përshëndetje! Dua të flasim për një faqe interneti.', en:'Hello! I would like to discuss a website.', de:'Hallo! Ich möchte mit Ihnen über eine Website sprechen.'};
+      return 'https://wa.me/38343844023?text=' + encodeURIComponent(this.enquiry || greeting[this.lang]);
+    },
     removeBuild() {
       this.selectedBuild = ''; this.selectedBuildPrice = '';
-      this.selectedPackage = [this.selectedBuild, this.selectedCare].filter(Boolean).join(' + ');
     },
     removeCare() {
-      this.selectedCare = ''; this.selectedCarePrice = '';
-      this.selectedPackage = [this.selectedBuild, this.selectedCare].filter(Boolean).join(' + ');
+      this.carePlan = null; this.selectedCarePrice = '';
     },
-    choosePackage(type, nameSq, nameEn) {
-      nameEn = nameEn || nameSq;
-      const label = this.lang === 'sq' ? nameSq : nameEn;
+    choosePackage(type, nameSq) {
       if (type === 'care') {
-        this.selectedCare = label;
+        this.carePlan = Object.values(this.finderCares).find(plan => plan.sq === nameSq);
         this.selectedCarePrice = this.carePriceMap[nameSq] || '';
       } else {
-        this.selectedBuild = label;
+        this.selectedBuild = nameSq;
         this.selectedBuildPrice = this.buildPriceMap[nameSq] || '';
-      }
-      this.selectedPackage = [this.selectedBuild, this.selectedCare].filter(Boolean).join(' + ');
-      const b = this.selectedBuild, c = this.selectedCare;
-      if (this.lang === 'sq') {
-        this.message = (b && c) ? `Përshëndetje! Jam i/e interesuar për paketën ${b} me ${c}. `
-          : b ? `Përshëndetje! Jam i/e interesuar për paketën ${b}. `
-          : `Përshëndetje! Jam i/e interesuar për ${c}. `;
-      } else if (this.lang === 'de') {
-        this.message = (b && c) ? `Hallo! Ich interessiere mich für das Paket ${b} mit ${c}. `
-          : b ? `Hallo! Ich interessiere mich für das Paket ${b}. `
-          : `Hallo! Ich interessiere mich für ${c}. `;
-      } else {
-        this.message = (b && c) ? `Hi, I'm interested in the ${b} package with ${c}. `
-          : b ? `Hi, I'm interested in the ${b} package. `
-          : `Hi, I'm interested in ${c}. `;
       }
       const scrollTargetId = (type === 'build' && !this.selectedCare) ? 'kujdes' : 'kontakt';
       this.$nextTick(() => {
-        const target = document.getElementById(scrollTargetId);
+        const target = document.getElementById(scrollTargetId) || document.getElementById('kontakt');
         if (target) target.scrollIntoView({ behavior: 'smooth' });
-        else window.location.href = 'kontakt.html';
+        else window.location.href = translatedLink('kontakt.html', this.lang);
       });
     },
     bookingOpen: false,
@@ -1145,9 +1139,9 @@
       ecommerce:{ sq:'E-commerce', en:'E-commerce' }
     },
     finderCares: {
-      basic:    { sq:'Kujdes Bazë',     en:'Care Basic' },
-      standard: { sq:'Kujdes Standard', en:'Care Standard' },
-      premium:  { sq:'Kujdes Premium',  en:'Care Premium' }
+      basic:    { sq:'Kujdes Bazë',     en:'Care Basic', de:'Care Basic' },
+      standard: { sq:'Kujdes Standard', en:'Care Standard', de:'Care Standard' },
+      premium:  { sq:'Kujdes Premium',  en:'Care Premium', de:'Care Premium' }
     },
     finderStart() {
       this.finderStep = 1;
@@ -1177,25 +1171,17 @@
       const b = this.finderBuild, c = this.finderCare;
       if (!b || !c) return;
       this.selectedBuild = this.lang === 'sq' ? b.sq : b.en;
-      this.selectedCare = this.lang === 'sq' ? c.sq : c.en;
+      this.carePlan = c;
       this.selectedBuildPrice = this.buildPriceMap[b.sq] || '';
       this.selectedCarePrice = this.carePriceMap[c.sq] || '';
-      this.selectedPackage = [this.selectedBuild, this.selectedCare].filter(Boolean).join(' + ');
-      if (this.lang === 'sq') {
-        this.message = `Përshëndetje! Testi i paketave më sugjeroi paketën ${b.sq} me ${c.sq}. `;
-      } else if (this.lang === 'de') {
-        this.message = `Hallo! Der Paket-Finder hat mir das Paket ${b.en} mit ${c.en} empfohlen. `;
-      } else {
-        this.message = `Hi, the package finder recommended the ${b.en} package with ${c.en}. `;
-      }
       this.finderOpen = false;
       this.$nextTick(() => {
         const target = document.getElementById('kontakt');
         if (target) target.scrollIntoView({ behavior:'smooth' });
-        else window.location.href = 'kontakt.html';
+        else window.location.href = translatedLink('kontakt.html', this.lang);
       });
     }
-  }" x-init="document.documentElement.lang = lang" x-effect="document.documentElement.lang = lang; document.body.style.overflow = finderOpen ? 'hidden' : ''">
+  }" x-init="document.documentElement.lang = lang" x-effect="updateLanguage(lang); document.body.style.overflow = finderOpen ? 'hidden' : ''">
 
   <header>
     <div class="nav">
@@ -1330,7 +1316,7 @@
           </div>
           <div class="finder-result-card">
             <div class="fr-label"><span x-show="lang==='sq'">Kujdesi mujor</span><span x-show="lang==='en'" x-cloak>Care plan</span><span x-show="lang==='de'" x-cloak>Betreuungsplan</span></div>
-            <div class="fr-name" x-text="lang==='sq' ? finderCare?.sq : finderCare?.en"></div>
+            <div class="fr-name" x-text="finderCare?.[lang]"></div>
           </div>
           <a href="#kontakt" class="btn btn-primary btn-block" style="margin-top:16px" @click="chooseFinderResult()">
             <span x-show="lang==='sq'">Vazhdo te kontakti</span><span x-show="lang==='en'" x-cloak>Continue to contact</span><span x-show="lang==='de'" x-cloak>Weiter zum Kontakt</span>
@@ -1497,7 +1483,7 @@
             <li><span x-show="lang==='sq'">30 min/muaj ndryshime përmbajtje</span><span x-show="lang==='en'" x-cloak>30 min/month content edits</span><span x-show="lang==='de'" x-cloak>30 Min./Monat Inhaltsänderungen</span></li>
             <li><span x-show="lang==='sq'">Mbështetje me email</span><span x-show="lang==='en'" x-cloak>Email support</span><span x-show="lang==='de'" x-cloak>E-Mail-Support</span></li>
           </ul>
-          <a href="#kontakt" class="btn btn-ghost btn-block" @click="choosePackage('care', 'Kujdes Bazë', 'Care Basic')"><span x-show="lang==='sq'">Zgjidh Bazë</span><span x-show="lang==='en'" x-cloak>Choose Basic</span><span x-show="lang==='de'" x-cloak>Basic wählen</span></a>
+          <a href="#kontakt" class="btn btn-ghost btn-block" @click="choosePackage('care', 'Kujdes Bazë')"><span x-show="lang==='sq'">Zgjidh Bazë</span><span x-show="lang==='en'" x-cloak>Choose Basic</span><span x-show="lang==='de'" x-cloak>Basic wählen</span></a>
         </div>
 
         <div class="price-card featured reveal reveal-2">
@@ -1513,7 +1499,7 @@
             <li><span x-show="lang==='sq'">Raport mujor</span><span x-show="lang==='en'" x-cloak>Monthly report</span><span x-show="lang==='de'" x-cloak>Monatlicher Bericht</span></li>
             <li><span x-show="lang==='sq'">Email + WhatsApp</span><span x-show="lang==='en'" x-cloak>Email + WhatsApp support</span><span x-show="lang==='de'" x-cloak>E-Mail- + WhatsApp-Support</span></li>
           </ul>
-          <a href="#kontakt" class="btn btn-primary btn-block" @click="choosePackage('care', 'Kujdes Standard', 'Care Standard')"><span x-show="lang==='sq'">Zgjidh Standard</span><span x-show="lang==='en'" x-cloak>Choose Standard</span><span x-show="lang==='de'" x-cloak>Standard wählen</span></a>
+          <a href="#kontakt" class="btn btn-primary btn-block" @click="choosePackage('care', 'Kujdes Standard')"><span x-show="lang==='sq'">Zgjidh Standard</span><span x-show="lang==='en'" x-cloak>Choose Standard</span><span x-show="lang==='de'" x-cloak>Standard wählen</span></a>
         </div>
 
         <div class="price-card reveal reveal-3">
@@ -1528,7 +1514,7 @@
             <li><span x-show="lang==='sq'">Foto e renditjes SEO</span><span x-show="lang==='en'" x-cloak>SEO ranking snapshot</span><span x-show="lang==='de'" x-cloak>SEO-Ranking-Bericht</span></li>
             <li><span x-show="lang==='sq'">Telefon, përgjigje brenda ditës</span><span x-show="lang==='en'" x-cloak>Phone, same-day response</span><span x-show="lang==='de'" x-cloak>Telefon, Antwort am selben Tag</span></li>
           </ul>
-          <a href="#kontakt" class="btn btn-ghost btn-block" @click="choosePackage('care', 'Kujdes Premium', 'Care Premium')"><span x-show="lang==='sq'">Zgjidh Premium</span><span x-show="lang==='en'" x-cloak>Choose Premium</span><span x-show="lang==='de'" x-cloak>Premium wählen</span></a>
+          <a href="#kontakt" class="btn btn-ghost btn-block" @click="choosePackage('care', 'Kujdes Premium')"><span x-show="lang==='sq'">Zgjidh Premium</span><span x-show="lang==='en'" x-cloak>Choose Premium</span><span x-show="lang==='de'" x-cloak>Premium wählen</span></a>
         </div>
       </div>
     </div>
@@ -1556,7 +1542,7 @@
             </div>
             <div>
               <span class="label">WhatsApp</span>
-              <a href="https://wa.me/38343844023" target="_blank" rel="noopener">+383 43 844 023</a>
+              <a href="https://wa.me/38343844023" :href="whatsappUrl" target="_blank" rel="noopener">+383 43 844 023</a>
             </div>
             <div>
               <span class="label"><span x-show="lang==='sq'">Lokacioni</span><span x-show="lang==='en'" x-cloak>Location</span><span x-show="lang==='de'" x-cloak>Standort</span></span>
@@ -1580,22 +1566,23 @@
           method="POST"
           @submit.prevent="
             const fd = new FormData($el);
-            let waText = `Përshëndetje! Jam ${fd.get('name') || ''}`;
-            if (fd.get('business')) waText += ` nga *${fd.get('business')}*`;
-            waText += '.';
-            const waMsg = (fd.get('message') || '').replace(/^Përshëndetje!\s*/, '');
-            if (waMsg) waText += `\n\n${waMsg}`;
-            if (fd.get('email')) waText += `\n\nEmail: ${fd.get('email')}`;
-            window.open('https://wa.me/38343844023?text=' + encodeURIComponent(waText), '_blank', 'noopener');
             status = 'sending';
             fetch($el.action, { method:'POST', body: fd, headers:{ 'Accept':'application/json' } })
-              .then(r => { status = r.ok ? 'success' : 'error'; if (r.ok) { $el.reset(); selectedPackage=''; selectedBuild=''; selectedCare=''; selectedBuildPrice=''; selectedCarePrice=''; message=''; } })
-              .catch(() => status = 'error')
+              .then(r => {
+                if (!r.ok) { status = 'error'; return; }
+                $el.reset();
+                removeBuild();
+                removeCare();
+                customMessage = null;
+                status = 'success';
+              })
+              .catch(() => status = 'error');
           "
         >
           <template x-if="status !== 'success'">
             <div style="display:flex; flex-direction:column; gap:12px;">
               <input type="hidden" name="_subject" value="Kërkesë e re nga programerat.com">
+              <input type="hidden" name="language" :value="lang">
               <input type="hidden" name="package" :value="selectedPackage">
               <div class="selection-ledger" x-show="selectedBuild || selectedCare" x-cloak>
                 <div class="sl-head">
@@ -1606,26 +1593,26 @@
                   <span class="sl-dot sl-dot-build"></span>
                   <span class="sl-name" x-text="selectedBuild"></span>
                   <span class="sl-price" x-text="selectedBuildPrice"></span>
-                  <button type="button" class="sl-remove" @click="removeBuild()" aria-label="Remove">×</button>
+                  <button type="button" class="sl-remove" @click="removeBuild()" :aria-label="lang==='de' ? 'Entfernen' : lang==='sq' ? 'Hiq' : 'Remove'">×</button>
                 </div>
                 <div class="sl-row" x-show="selectedCare" x-cloak x-transition:enter="sl-enter" x-transition:enter-start="sl-enter-start" x-transition:enter-end="sl-enter-end">
                   <span class="sl-dot sl-dot-care"></span>
                   <span class="sl-name" x-text="selectedCare"></span>
                   <span class="sl-price" x-text="selectedCarePrice + careSuffix"></span>
-                  <button type="button" class="sl-remove" @click="removeCare()" aria-label="Remove">×</button>
+                  <button type="button" class="sl-remove" @click="removeCare()" :aria-label="lang==='de' ? 'Entfernen' : lang==='sq' ? 'Hiq' : 'Remove'">×</button>
                 </div>
                 <div class="sl-total" x-show="selectedBuild && selectedCare" x-cloak>
-                  <span x-show="lang==='sq'">Sot</span><span x-show="lang==='en'" x-cloak>Today</span><span x-show="lang==='de'" x-cloak>Heute</span>
+                  <span x-show="lang==='sq'">Çmimi i faqes</span><span x-show="lang==='en'" x-cloak>Build price</span><span x-show="lang==='de'" x-cloak>Website</span>
                   <strong x-text="selectedBuildPrice"></strong>
                   <span class="sl-total-sep">·</span>
-                  <span x-show="lang==='sq'">pastaj</span><span x-show="lang==='en'" x-cloak>then</span><span x-show="lang==='de'" x-cloak>dann</span>
+                  <span x-show="lang==='sq'">Mirëmbajtja</span><span x-show="lang==='en'" x-cloak>Care</span><span x-show="lang==='de'" x-cloak>Betreuung</span>
                   <strong x-text="selectedCarePrice + careSuffix"></strong>
                 </div>
               </div>
-              <input type="text" name="name" :placeholder="lang==='sq' ? 'Emri juaj' : 'Your name'" required :disabled="status==='sending'">
-              <input type="email" name="email" :placeholder="lang==='sq' ? 'Email' : 'Email'" required :disabled="status==='sending'">
-              <input type="text" name="business" :placeholder="lang==='sq' ? 'Emri i biznesit' : 'Business name'" :disabled="status==='sending'">
-              <textarea name="message" x-model="message" :placeholder="lang==='sq' ? 'Më tregoni pak për projektin tuaj...' : 'Tell us about your project...'" required :disabled="status==='sending'"></textarea>
+              <input type="text" name="name" :placeholder="lang==='de' ? 'Ihr Name' : lang==='sq' ? 'Emri juaj' : 'Your name'" :aria-label="lang==='de' ? 'Ihr Name' : lang==='sq' ? 'Emri juaj' : 'Your name'" required :disabled="status==='sending'">
+              <input type="email" name="email" :placeholder="lang==='de' ? 'Ihre E-Mail-Adresse' : lang==='sq' ? 'Email' : 'Email'" :aria-label="lang==='de' ? 'Ihre E-Mail-Adresse' : lang==='sq' ? 'Email' : 'Email'" required :disabled="status==='sending'">
+              <input type="text" name="business" :placeholder="lang==='de' ? 'Name Ihres Unternehmens' : lang==='sq' ? 'Emri i biznesit' : 'Business name'" :aria-label="lang==='de' ? 'Name Ihres Unternehmens' : lang==='sq' ? 'Emri i biznesit' : 'Business name'" :disabled="status==='sending'">
+              <textarea name="message" :value="customMessage ?? enquiry" @input="customMessage = $event.target.value" :placeholder="lang==='de' ? 'Erzählen Sie uns kurz von Ihrem Projekt …' : lang==='sq' ? 'Më tregoni pak për projektin tuaj...' : 'Tell us about your project...'" :aria-label="lang==='de' ? 'Erzählen Sie uns kurz von Ihrem Projekt …' : lang==='sq' ? 'Më tregoni pak për projektin tuaj...' : 'Tell us about your project...'" required :disabled="status==='sending'"></textarea>
               <button type="submit" class="btn btn-primary btn-block" :disabled="status==='sending'">
                 <span x-show="status!=='sending'"><span x-show="lang==='sq'">Dërgo mesazhin</span><span x-show="lang==='en'" x-cloak>Send message</span><span x-show="lang==='de'" x-cloak>Nachricht senden</span></span>
                 <span x-show="status==='sending'" style="display:inline-flex; align-items:center; gap:8px;">
@@ -1633,11 +1620,10 @@
                   <span x-show="lang==='sq'">Duke dërguar…</span><span x-show="lang==='en'" x-cloak>Sending…</span><span x-show="lang==='de'" x-cloak>Wird gesendet…</span>
                 </span>
               </button>
-              <p style="color:var(--text-faint); font-size:12.5px; margin-top:-2px;">
-                <span x-show="lang==='sq'">Në dërgim hapet edhe WhatsApp me mesazhin gati — thjesht shtypni "Send" atje.</span>
-                <span x-show="lang==='en'" x-cloak>Submitting also opens WhatsApp with your message ready — just hit "Send" there.</span><span x-show="lang==='de'" x-cloak>Beim Senden öffnet sich auch WhatsApp mit Ihrer fertigen Nachricht — dort einfach auf „Senden" tippen.</span>
-              </p>
-              <p x-show="status==='error'" style="color:#fb7185; font-size:13.5px; margin-top:2px;">
+              <a class="btn btn-ghost btn-block" href="https://wa.me/38343844023" :href="whatsappUrl" target="_blank" rel="noopener">
+                <span x-show="lang==='sq'">Ose na shkruani në WhatsApp</span><span x-show="lang==='en'" x-cloak>Or contact us on WhatsApp</span><span x-show="lang==='de'" x-cloak>Oder per WhatsApp schreiben</span>
+              </a>
+              <p role="alert" x-show="status==='error'" style="color:#fb7185; font-size:13.5px; margin-top:2px;">
                 <span x-show="lang==='sq'">Diçka shkoi keq. Provoni përsëri ose na shkruani direkt te</span>
                 <span x-show="lang==='en'" x-cloak>Something went wrong. Try again or email us directly at</span><span x-show="lang==='de'" x-cloak>Etwas ist schiefgelaufen. Versuchen Sie es erneut oder schreiben Sie uns direkt an</span>
                 kontakt@programerat.com.
@@ -1645,13 +1631,12 @@
             </div>
           </template>
           <template x-if="status === 'success'">
-            <div style="text-align:center; padding:30px 10px;">
+            <div role="status" style="text-align:center; padding:30px 10px;">
               <p style="font-family:var(--display); font-size:18px; margin-bottom:8px;">
                 <span x-show="lang==='sq'">Faleminderit!</span><span x-show="lang==='en'" x-cloak>Thank you!</span><span x-show="lang==='de'" x-cloak>Vielen Dank!</span>
               </p>
               <p style="color:var(--text-dim); font-size:14.5px;">
-                <span x-show="lang==='sq'">Mesazhi u dërgua, dhe në tab-in tjetër WhatsApp e ka gati — mos harroni ta dërgoni edhe atje. Do t'ju përgjigjemi brenda 24 orëve.</span>
-                <span x-show="lang==='en'" x-cloak>Your message is in, and WhatsApp is open in another tab with it ready — don't forget to hit send there too. We'll reply within 24 hours.</span><span x-show="lang==='de'" x-cloak>Ihre Nachricht ist eingegangen, und WhatsApp ist in einem weiteren Tab mit der fertigen Nachricht geöffnet — bitte auch dort senden. Wir antworten innerhalb von 24 Stunden.</span>
+                <span x-show="lang==='sq'">E morëm mesazhin tuaj. Do t’ju përgjigjemi brenda 24 orëve.</span><span x-show="lang==='en'" x-cloak>We received your message. We’ll reply within 24 hours.</span><span x-show="lang==='de'" x-cloak>Ihre Nachricht ist eingegangen. Wir antworten innerhalb von 24 Stunden.</span>
               </p>
             </div>
           </template>
@@ -1679,7 +1664,7 @@
           <a href="https://www.instagram.com/programerat" target="_blank" rel="noopener" aria-label="Instagram">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2.72 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.22.6 1.77 1.15.55.55.9 1.11 1.15 1.77.25.64.42 1.37.47 2.43.05 1.06.06 1.4.06 4.12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43-.26.66-.6 1.22-1.15 1.77-.55.55-1.11.9-1.77 1.15-.64.25-1.37.42-2.43.47-1.06.05-1.4.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47-.66-.26-1.22-.6-1.77-1.15-.55-.55-.9-1.11-1.15-1.77-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.72 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.22 1.15-1.77.55-.55 1.11-.9 1.77-1.15.64-.25 1.37-.42 2.43-.47C8.94 2.01 9.28 2 12 2zm0 1.8c-2.67 0-2.99.01-4.04.06-.87.04-1.34.18-1.65.3-.42.16-.71.35-1.02.66-.31.31-.5.6-.66 1.02-.12.31-.26.78-.3 1.65C4.28 8.5 4.27 8.82 4.27 12s.01 3.5.06 4.51c.04.87.18 1.34.3 1.65.16.42.35.71.66 1.02.31.31.6.5 1.02.66.31.12.78.26 1.65.3 1.05.05 1.37.06 4.04.06s2.99-.01 4.04-.06c.87-.04 1.34-.18 1.65-.3.42-.16.71-.35 1.02-.66.31-.31.5-.6.66-1.02.12-.31.26-.78.3-1.65.05-1.01.06-1.33.06-4.51s-.01-3.5-.06-4.51c-.04-.87-.18-1.34-.3-1.65-.16-.42-.35-.71-.66-1.02-.31-.31-.6-.5-1.02-.66-.31-.12-.78-.26-1.65-.3C14.99 3.81 14.67 3.8 12 3.8zm0 3.05a5.15 5.15 0 110 10.3 5.15 5.15 0 010-10.3zm0 1.8a3.35 3.35 0 100 6.7 3.35 3.35 0 000-6.7zm5.35-2a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg>
           </a>
-          <a href="https://wa.me/38343844023" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <a href="https://wa.me/38343844023" :href="whatsappUrl" target="_blank" rel="noopener" aria-label="WhatsApp">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.29-.76.95-.93 1.14-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.77-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.51-.07-.15-.66-1.59-.91-2.18-.24-.57-.48-.5-.66-.51-.17-.01-.37-.01-.56-.01-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.43s1.05 2.82 1.19 3.01c.15.2 2.06 3.14 4.99 4.4.7.3 1.24.48 1.67.61.7.22 1.34.19 1.84.12.56-.08 1.73-.71 1.97-1.39.24-.68.24-1.27.17-1.39-.07-.12-.26-.2-.55-.34z"/><path d="M12 2C6.48 2 2 6.48 2 12c0 1.98.58 3.83 1.58 5.39L2 22l4.75-1.53A9.96 9.96 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.2c-1.72 0-3.32-.5-4.67-1.36l-.34-.21-3.05.98.99-2.98-.22-.35A8.18 8.18 0 013.8 12c0-4.53 3.68-8.2 8.2-8.2s8.2 3.68 8.2 8.2-3.67 8.2-8.2 8.2z"/></svg>
           </a>
         </div>
@@ -1690,10 +1675,10 @@
   <!-- ============ WHATSAPP FLOAT BUTTON ============ -->
   <a
     class="whatsapp-float"
-    href="https://wa.me/38343844023?text=P%C3%ABrshendetje%2C%20jam%20i%2Fe%20interesuar%20p%C3%ABr%20nj%C3%AB%20website."
+    href="https://wa.me/38343844023" :href="whatsappUrl"
     target="_blank"
     rel="noopener"
-    aria-label="Kontaktoni në WhatsApp"
+    :aria-label="lang==='de' ? 'Per WhatsApp kontaktieren' : lang==='en' ? 'Contact us on WhatsApp' : 'Na kontaktoni në WhatsApp'"
   >
     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.29-.76.95-.93 1.14-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.77-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.51-.07-.15-.66-1.59-.91-2.18-.24-.57-.48-.5-.66-.51-.17-.01-.37-.01-.56-.01-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.43s1.05 2.82 1.19 3.01c.15.2 2.06 3.14 4.99 4.4.7.3 1.24.48 1.67.61.7.22 1.34.19 1.84.12.56-.08 1.73-.71 1.97-1.39.24-.68.24-1.27.17-1.39-.07-.12-.26-.2-.55-.34z"/><path d="M12 2C6.48 2 2 6.48 2 12c0 1.98.58 3.83 1.58 5.39L2 22l4.75-1.53A9.96 9.96 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.2c-1.72 0-3.32-.5-4.67-1.36l-.34-.21-3.05.98.99-2.98-.22-.35A8.18 8.18 0 013.8 12c0-4.53 3.68-8.2 8.2-8.2s8.2 3.68 8.2 8.2-3.67 8.2-8.2 8.2z"/></svg>
   </a>

@@ -62,6 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="assets/language.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 <script type="application/ld+json">
 {
@@ -1050,7 +1051,7 @@
 </style>
 </head>
 <body x-data="{
-    lang: 'sq',
+    lang: pageLanguage(),
     mobileOpen: false,
     selectedPackage: '',
     selectedBuild: '',
@@ -1100,7 +1101,7 @@
       this.$nextTick(() => {
         const target = document.getElementById(scrollTargetId);
         if (target) target.scrollIntoView({ behavior: 'smooth' });
-        else window.location.href = 'kontakt.html';
+        else window.location.href = translatedLink('kontakt.html', this.lang);
       });
     },
     bookingOpen: false,
@@ -1190,10 +1191,10 @@
       this.$nextTick(() => {
         const target = document.getElementById('kontakt');
         if (target) target.scrollIntoView({ behavior:'smooth' });
-        else window.location.href = 'kontakt.html';
+        else window.location.href = translatedLink('kontakt.html', this.lang);
       });
     }
-  }" x-init="document.documentElement.lang = lang" x-effect="document.documentElement.lang = lang; document.body.style.overflow = finderOpen ? 'hidden' : ''">
+  }" x-init="document.documentElement.lang = lang" x-effect="updateLanguage(lang); document.body.style.overflow = finderOpen ? 'hidden' : ''">
 
   <header>
     <div class="nav">
@@ -1439,6 +1440,7 @@
   <!-- ============ WHATSAPP FLOAT BUTTON ============ -->
   <a
     class="whatsapp-float"
+    :href="'https://wa.me/38343844023?text=' + encodeURIComponent(lang==='de' ? 'Hallo, ich interessiere mich für eine Website.' : lang==='en' ? 'Hi, I am interested in a website.' : 'Përshëndetje, jam i/e interesuar për një faqe interneti.')"
     href="https://wa.me/38343844023?text=P%C3%ABrshendetje%2C%20jam%20i%2Fe%20interesuar%20p%C3%ABr%20nj%C3%AB%20website."
     target="_blank"
     rel="noopener"

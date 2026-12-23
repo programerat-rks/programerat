@@ -38,6 +38,8 @@
 </script>
 <title>Website për Biznesin Tuaj në Kosovë | Demo Falas – Programerat</title>
 <meta name="description" content="Merrni një demo falas dhe personale të website-it për biznesin tuaj. Programerat ndërton faqe interneti profesionale në Kosovë, çmime fikse nga €249 — pa surpriza.">
+<link rel="alternate" hreflang="de" href="https://programerat.com/de.html">
+<link rel="alternate" hreflang="sq" href="https://programerat.com/">
 <link rel="canonical" href="https://programerat.com/">
 
 <meta property="og:type" content="website">
@@ -62,6 +64,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="assets/language.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 <script type="application/ld+json">
 {
@@ -1060,7 +1063,7 @@
 </style>
 </head>
 <body x-data="{
-    lang: 'sq',
+    lang: pageLanguage(),
     mobileOpen: false,
     selectedPackage: '',
     selectedBuild: '',
@@ -1110,7 +1113,7 @@
       this.$nextTick(() => {
         const target = document.getElementById(scrollTargetId);
         if (target) target.scrollIntoView({ behavior: 'smooth' });
-        else window.location.href = 'kontakt.html';
+        else window.location.href = translatedLink('kontakt.html', this.lang);
       });
     },
     bookingOpen: false,
@@ -1200,10 +1203,10 @@
       this.$nextTick(() => {
         const target = document.getElementById('kontakt');
         if (target) target.scrollIntoView({ behavior:'smooth' });
-        else window.location.href = 'kontakt.html';
+        else window.location.href = translatedLink('kontakt.html', this.lang);
       });
     }
-  }" x-init="document.documentElement.lang = lang" x-effect="document.documentElement.lang = lang; document.body.style.overflow = finderOpen ? 'hidden' : ''">
+  }" x-init="document.documentElement.lang = lang" x-effect="updateLanguage(lang); document.body.style.overflow = finderOpen ? 'hidden' : ''">
 
   <header>
     <div class="nav">
@@ -1220,6 +1223,7 @@
         </span>
       </nav>
       <div class="nav-right">
+        <a href="de.html" hreflang="de" lang="de" aria-label="Deutsch" style="font-weight:700;padding:10px 0">DE</a>
         <a href="fillo-projektin.html" class="btn btn-primary btn-sm nav-cta">
           <span x-show="lang==='sq'">Demo falas</span><span x-show="lang==='en'" x-cloak>Free demo</span><span x-show="lang==='de'" x-cloak>Kostenlose Demo</span>
         </a>
@@ -1391,6 +1395,7 @@
           <span x-show="lang==='en'" x-cloak style="transition-delay:210ms"  class="word accent" x-transition:enter="word-enter" x-transition:enter-start="word-enter-start" x-transition:enter-end="word-enter-end" x-transition:leave="word-leave" x-transition:leave-start="word-leave-start" x-transition:leave-end="word-leave-end">your</span>
           <span x-show="lang==='en'" x-cloak style="transition-delay:245ms"  class="word accent" x-transition:enter="word-enter" x-transition:enter-start="word-enter-start" x-transition:enter-end="word-enter-end" x-transition:leave="word-leave" x-transition:leave-start="word-leave-start" x-transition:leave-end="word-leave-end">digital</span>
           <span x-show="lang==='en'" x-cloak style="transition-delay:280ms"  class="word accent" x-transition:enter="word-enter" x-transition:enter-start="word-enter-start" x-transition:enter-end="word-enter-end" x-transition:leave="word-leave" x-transition:leave-start="word-leave-start" x-transition:leave-end="word-leave-end">future.</span>
+          <span x-show="lang==='de'" x-cloak>Websites für kleine Unternehmen</span>
         </h1>
         <p class="lead reveal in-view reveal-2">
           <span x-show="lang==='sq'">Krijojmë faqe interneti, dyqane online dhe sisteme të personalizuara që ndihmojnë biznesin tuaj të gjejë më shumë klientë dhe të kursejë kohë.</span>
@@ -1469,7 +1474,7 @@
           <span class="lt-slide"></span>
           <button :class="lang==='sq' && 'active'" @click="lang='sq'" aria-label="Shqip" title="Shqip">🇦🇱</button>
           <button :class="lang==='en' && 'active'" @click="lang='en'" aria-label="English" title="English">🇬🇧</button>
-          <button :class="lang==='de' && 'active'" @click="lang='de'" aria-label="Deutsch" title="Deutsch">🇩🇪</button>
+          <button :class="lang==='de' && 'active'" @click="window.location.href='de.html'" aria-label="Deutsch" title="Deutsch">🇩🇪</button>
         </div>
         <div class="footer-social">
           <a href="https://www.facebook.com/programerat" target="_blank" rel="noopener" aria-label="Facebook">
@@ -1489,6 +1494,7 @@
   <!-- ============ WHATSAPP FLOAT BUTTON ============ -->
   <a
     class="whatsapp-float"
+    :href="'https://wa.me/38343844023?text=' + encodeURIComponent(lang==='de' ? 'Hallo, ich interessiere mich für eine Website.' : lang==='en' ? 'Hi, I am interested in a website.' : 'Përshëndetje, jam i/e interesuar për një faqe interneti.')"
     href="https://wa.me/38343844023?text=P%C3%ABrshendetje%2C%20jam%20i%2Fe%20interesuar%20p%C3%ABr%20nj%C3%AB%20website."
     target="_blank"
     rel="noopener"

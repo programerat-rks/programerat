@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Demo Falas e Website-it për Biznesin Tuaj | Programerat</title>
-<meta name="description" content="Merrni një demo falas dhe personale të website-it për biznesin tuaj. Plotësoni formularin dhe shihni një shembull të vërtetë, pa asnjë detyrim apo pagesë.">
+<title data-en="Free website demo for your business | Programerat" data-de="Kostenlose Website-Demo für Ihr Unternehmen | Programerat">Demo Falas e Website-it për Biznesin Tuaj | Programerat</title>
+<meta name="description" data-en="Request a free, personalised website demo for your business. No obligation to buy." data-de="Fordern Sie eine kostenlose, individuelle Website-Demo für Ihr Unternehmen an. Unverbindlich und ohne Kaufverpflichtung."
+       content="Merrni një demo falas dhe personale të website-it për biznesin tuaj. Plotësoni formularin dhe shihni një shembull të vërtetë, pa asnjë detyrim apo pagesë.">
 <link rel="canonical" href="https://programerat.com/fillo-projektin.html">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-black-32.png">
 
@@ -115,7 +116,11 @@
     animation: livePulse 2.4s ease-in-out infinite;
   }
 
-  .brand{ display:flex; align-items:center; gap:10px; margin-bottom:28px; }
+  .page-heading{ display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:12px; margin-bottom:28px; }
+  .brand{ display:flex; align-items:center; gap:10px; }
+  #language{ width:auto; font-size:14px; padding:9px; }
+  fieldset, .radio, .check{ min-width:0; overflow-wrap:anywhere; }
+  .radio input, .check input{ flex:none; }
   .brand img{ width:28px; height:28px; }
   .brand span{ font-family: var(--display); font-weight:700; font-size:17px; }
 
@@ -297,133 +302,140 @@
   <div class="aurora"><span></span><span></span></div>
   <div class="reg-mark"></div>
   <div class="reg-mark reg-mark-2"></div>
-  <div class="coord">FORMULAR / KËRKESË-DEMO</div>
+  <div class="coord" data-en="FORM / DEMO REQUEST" data-de="FORMULAR / DEMO-ANFRAGE">FORMULAR / KËRKESË-DEMO</div>
 </div>
 
 <div class="wrap">
 
-  <a href="index.html" class="brand">
-    <img src="assets/logo.png" alt="Programerat">
-    <span>Programerat</span>
-  </a>
+  <header class="page-heading">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="">
+      <span>Programerat</span>
+    </a>
+    <select id="language" aria-label="Gjuha" data-en="Language" data-de="Sprache">
+      <option value="sq" lang="sq">Shqip</option>
+      <option value="en" lang="en">English</option>
+      <option value="de" lang="de">Deutsch</option>
+    </select>
+  </header>
 
-  <div class="eyebrow"><span class="dot"></span> Kërkesë për Demo Falas</div>
+  <div class="eyebrow"><span class="dot"></span><span data-en="Request a free demo" data-de="Kostenlose Demo anfragen">Kërkesë për Demo Falas</span></div>
 
-  <h1>Merrni një Demo Falas të Website-it Tuaj</h1>
-  <p class="lead">Plotësoni formularin më poshtë me informacionin e biznesit tuaj dhe ne përgatisim një <strong>demo falas, personale</strong> — një shembull i vërtetë i website-it tuaj, jo një template gjenerike — pa asnjë detyrim apo pagesë.</p>
+  <h1 data-en="See how your new website could look" data-de="So könnte Ihre neue Website aussehen">Merrni një Demo Falas të Website-it Tuaj</h1>
+  <p class="lead"><span data-en="Tell us about your business and we’ll create a" data-de="Erzählen Sie uns von Ihrem Unternehmen. Wir erstellen für Sie eine">Plotësoni formularin më poshtë me informacionin e biznesit tuaj dhe ne përgatisim një</span> <strong data-en="free, personalised demo" data-de="kostenlose, individuelle Demo">demo falas, personale</strong><span data-en=". You’ll see a sample of your own site, with no obligation to buy." data-de=". Sie sehen einen ersten Entwurf Ihrer Website und gehen keine Verpflichtung ein."> — një shembull i vërtetë i website-it tuaj, jo një template gjenerike — pa asnjë detyrim apo pagesë.</span></p>
 
   <div class="progress-rail" id="progressRail" aria-hidden="true">
-    <span class="pr-label">Progresi</span>
+    <span class="pr-label" data-en="Progress" data-de="Fortschritt">Progresi</span>
     <span class="pr-track"><span class="pr-fill" id="prFill"></span></span>
     <span class="pr-value" id="prValue">0%</span>
   </div>
 
-  <div class="success" id="successMsg">
-    <div class="s-status">Sinjali u mor</div>
-    <div class="s-body">Faleminderit! Formulari u dërgua me sukses. Do t'ju përgatisim një demo falas dhe do t'ju kontaktojmë brenda 1-2 ditësh pune.</div>
+  <div class="success" id="successMsg" role="status">
+    <div class="s-status" data-en="Request received" data-de="Anfrage erhalten">Sinjali u mor</div>
+    <div class="s-body" data-en="Thank you! We’ve received your request. We’ll prepare your free demo and get in touch within 1–2 working days." data-de="Vielen Dank für Ihre Anfrage! Wir bereiten Ihre kostenlose Demo vor und melden uns innerhalb von ein bis zwei Werktagen.">Faleminderit! Formulari u dërgua me sukses. Do t'ju përgatisim një demo falas dhe do t'ju kontaktojmë brenda 1-2 ditësh pune.</div>
   </div>
 
   <form id="intakeForm" action="https://formspree.io/f/moeaegek" method="POST">
 
     <fieldset>
-      <legend>Informacioni i Biznesit</legend>
+      <legend data-en="Your business" data-de="Ihr Unternehmen">Informacioni i Biznesit</legend>
 
       <div>
-        <label class="req" for="business">Emri i biznesit</label>
+        <label class="req" for="business" data-en="Business name" data-de="Firmenname">Emri i biznesit</label>
         <input type="text" id="business" name="Emri i biznesit" required>
       </div>
 
       <div>
-        <label for="industry">Fusha / Industria</label>
-        <input type="text" id="industry" name="Industria" placeholder="p.sh. Restorant, Salon, Ndërtimtari, Dyqan online...">
+        <label for="industry" data-en="Industry" data-de="Branche">Fusha / Industria</label>
+        <input type="text" id="industry" data-en="e.g. restaurant, salon, construction" data-de="z. B. Gastronomie, Friseursalon, Bau" name="Industria" placeholder="p.sh. Restorant, Salon, Ndërtimtari, Dyqan online...">
       </div>
 
       <div>
-        <label for="currentSite">A keni tashmë një website?</label>
+        <label for="currentSite" data-en="Current website, if you have one" data-de="Ihre bisherige Website, falls vorhanden">A keni tashmë një website?</label>
         <input type="url" id="currentSite" name="Website aktual" placeholder="https://...">
       </div>
     </fieldset>
 
     <fieldset>
-      <legend>Kontakti</legend>
+      <legend data-en="Contact details" data-de="Kontaktdaten">Kontakti</legend>
 
       <div>
-        <label class="req" for="name">Emri i personit të kontaktit</label>
+        <label class="req" for="name" data-en="Contact name" data-de="Name der Kontaktperson">Emri i personit të kontaktit</label>
         <input type="text" id="name" name="Emri i kontaktit" required>
       </div>
 
       <div>
-        <label class="req" for="phone">Numri i telefonit</label>
+        <label class="req" for="phone" data-en="Phone number" data-de="Telefonnummer">Numri i telefonit</label>
         <input type="tel" id="phone" name="Telefoni" required>
       </div>
 
       <div>
-        <label class="req" for="email">Email</label>
+        <label class="req" for="email" data-en="Email address" data-de="E-Mail-Adresse">Email</label>
         <input type="email" id="email" name="Email" required>
       </div>
     </fieldset>
 
     <fieldset>
-      <legend>Rreth Website-it</legend>
+      <legend data-en="Your website" data-de="Ihre Website">Rreth Website-it</legend>
 
       <div>
-        <label>Çfarë lloj website-i dëshironi?</label>
-        <div class="radios">
-          <label class="radio"><input type="radio" name="Lloji i website-it" value="Website prezantues"> Website prezantues</label>
-          <label class="radio"><input type="radio" name="Lloji i website-it" value="Dyqan online (e-commerce)"> Dyqan online</label>
-          <label class="radio"><input type="radio" name="Lloji i website-it" value="Sistem rezervimesh"> Sistem rezervimesh</label>
-          <label class="radio"><input type="radio" name="Lloji i website-it" value="Tjetër"> Tjetër</label>
+        <label id="websiteType" data-en="What type of website do you need?" data-de="Welche Art von Website benötigen Sie?">Çfarë lloj website-i dëshironi?</label>
+        <div class="radios" role="radiogroup" aria-labelledby="websiteType">
+          <label class="radio"><input type="radio" name="Lloji i website-it" value="Website prezantues"> <span data-en="Business website" data-de="Unternehmenswebsite">Website prezantues</span></label>
+          <label class="radio"><input type="radio" name="Lloji i website-it" value="Dyqan online (e-commerce)"> <span data-en="Online store" data-de="Onlineshop">Dyqan online</span></label>
+          <label class="radio"><input type="radio" name="Lloji i website-it" value="Sistem rezervimesh"> <span data-en="Booking system" data-de="Buchungssystem">Sistem rezervimesh</span></label>
+          <label class="radio"><input type="radio" name="Lloji i website-it" value="Tjetër"> <span data-en="Other" data-de="Sonstiges">Tjetër</span></label>
         </div>
       </div>
 
       <div>
-        <label>Cilat faqe ose karakteristika ju duhen?</label>
-        <div class="checks">
-          <label class="check"><input type="checkbox" name="Karakteristika" value="Ballina"> Ballina</label>
-          <label class="check"><input type="checkbox" name="Karakteristika" value="Rreth Nesh"> Rreth Nesh</label>
-          <label class="check"><input type="checkbox" name="Karakteristika" value="Shërbimet/Produktet"> Shërbimet/Produktet</label>
-          <label class="check"><input type="checkbox" name="Karakteristika" value="Galeri"> Galeri</label>
-          <label class="check"><input type="checkbox" name="Karakteristika" value="Kontakt"> Kontakt</label>
-          <label class="check"><input type="checkbox" name="Karakteristika" value="Blog"> Blog</label>
-          <label class="check"><input type="checkbox" name="Karakteristika" value="Rezervim online"> Rezervim online</label>
-          <label class="check"><input type="checkbox" name="Karakteristika" value="Pagesa online"> Pagesa online</label>
-          <label class="check"><input type="checkbox" name="Karakteristika" value="Multi-gjuhë"> Multi-gjuhë</label>
+        <label id="features" data-en="Which pages or features do you need?" data-de="Welche Seiten oder Funktionen benötigen Sie?">Cilat faqe ose karakteristika ju duhen?</label>
+        <div class="checks" role="group" aria-labelledby="features">
+          <label class="check"><input type="checkbox" name="Karakteristika" value="Ballina"> <span data-en="Home" data-de="Startseite">Ballina</span></label>
+          <label class="check"><input type="checkbox" name="Karakteristika" value="Rreth Nesh"> <span data-en="About us" data-de="Über uns">Rreth Nesh</span></label>
+          <label class="check"><input type="checkbox" name="Karakteristika" value="Shërbimet/Produktet"> <span data-en="Services or products" data-de="Leistungen oder Produkte">Shërbimet/Produktet</span></label>
+          <label class="check"><input type="checkbox" name="Karakteristika" value="Galeri"> <span data-en="Gallery" data-de="Galerie">Galeri</span></label>
+          <label class="check"><input type="checkbox" name="Karakteristika" value="Kontakt"> <span data-en="Contact" data-de="Kontakt">Kontakt</span></label>
+          <label class="check"><input type="checkbox" name="Karakteristika" value="Blog"> <span data-en="Blog" data-de="Blog">Blog</span></label>
+          <label class="check"><input type="checkbox" name="Karakteristika" value="Rezervim online"> <span data-en="Online booking" data-de="Onlinebuchung">Rezervim online</span></label>
+          <label class="check"><input type="checkbox" name="Karakteristika" value="Pagesa online"> <span data-en="Online payments" data-de="Onlinezahlungen">Pagesa online</span></label>
+          <label class="check"><input type="checkbox" name="Karakteristika" value="Multi-gjuhë"> <span data-en="Multiple languages" data-de="Mehrere Sprachen">Multi-gjuhë</span></label>
         </div>
       </div>
 
       <div>
-        <label for="content">A e keni gati përmbajtjen (tekste, foto, logo)?</label>
-        <div class="radios">
-          <label class="radio"><input type="radio" name="Përmbajtja gati" value="Po, kam gjithçka"> Po, kam gjithçka</label>
-          <label class="radio"><input type="radio" name="Përmbajtja gati" value="Pjesërisht"> Pjesërisht</label>
-          <label class="radio"><input type="radio" name="Përmbajtja gati" value="Jo, kam nevojë për ndihmë"> Jo, kam nevojë për ndihmë</label>
+        <label id="content" data-en="Do you have your text, photos and logo ready?" data-de="Liegen Ihre Texte, Fotos und Ihr Logo schon vor?">A e keni gati përmbajtjen (tekste, foto, logo)?</label>
+        <div class="radios" role="radiogroup" aria-labelledby="content">
+          <label class="radio"><input type="radio" name="Përmbajtja gati" value="Po, kam gjithçka"> <span data-en="Yes, everything is ready" data-de="Ja, alles ist bereit">Po, kam gjithçka</span></label>
+          <label class="radio"><input type="radio" name="Përmbajtja gati" value="Pjesërisht"> <span data-en="Some of it" data-de="Teilweise">Pjesërisht</span></label>
+          <label class="radio"><input type="radio" name="Përmbajtja gati" value="Jo, kam nevojë për ndihmë"> <span data-en="No, I need help" data-de="Nein, ich brauche Hilfe">Jo, kam nevojë për ndihmë</span></label>
         </div>
       </div>
 
       <div>
-        <label>A keni logo për biznesin?</label>
-        <div class="radios">
-          <label class="radio"><input type="radio" name="Logo" value="Po, kam logo"> Po, kam logo</label>
-          <label class="radio"><input type="radio" name="Logo" value="Jo, kam nevojë për logo"> Jo, kam nevojë për logo</label>
+        <label id="businessLogo" data-en="Does your business have a logo?" data-de="Hat Ihr Unternehmen ein Logo?">A keni logo për biznesin?</label>
+        <div class="radios" role="radiogroup" aria-labelledby="businessLogo">
+          <label class="radio"><input type="radio" name="Logo" value="Po, kam logo"> <span data-en="Yes, I have a logo" data-de="Ja, ich habe ein Logo">Po, kam logo</span></label>
+          <label class="radio"><input type="radio" name="Logo" value="Jo, kam nevojë për logo"> <span data-en="No, I need a logo" data-de="Nein, ich brauche ein Logo">Jo, kam nevojë për logo</span></label>
         </div>
       </div>
 
       <div>
-        <label for="references">Website-e që ju pëlqejnë si inspirim (opsionale)</label>
-        <input type="text" id="references" name="Referenca" placeholder="Lidhje ose emra website-esh">
+        <label for="references" data-en="Websites you like (optional)" data-de="Websites, die Ihnen gefallen (optional)">Website-e që ju pëlqejnë si inspirim (opsionale)</label>
+        <input type="text" id="references" data-en="Website links or names" data-de="Links oder Namen der Websites" name="Referenca" placeholder="Lidhje ose emra website-esh">
       </div>
 
       <div>
-        <label for="notes">Shënime shtesë</label>
-        <textarea id="notes" name="Shënime" placeholder="Çdo detaj tjetër që na ndihmon të kuptojmë projektin tuaj..."></textarea>
+        <label for="notes" data-en="Additional notes" data-de="Weitere Hinweise">Shënime shtesë</label>
+        <textarea id="notes" data-en="What else should we know about your project?" data-de="Was sollten wir noch über Ihr Projekt wissen?" name="Shënime" placeholder="Çdo detaj tjetër që na ndihmon të kuptojmë projektin tuaj..."></textarea>
       </div>
     </fieldset>
 
     <button type="submit" id="submitBtn">
-      <span id="submitLabel">Merrni një demo falas</span>
+      <span id="submitLabel" data-en="Request a free demo" data-de="Kostenlose Demo anfragen">Merrni një demo falas</span>
     </button>
-    <p class="note">Pa asnjë detyrim apo pagesë. Do t'ju kontaktojmë brenda 1-2 ditësh pune pas dërgimit të formularit.</p>
-    <p class="error-msg" id="errorMsg">Diçka shkoi keq — provoni përsëri apo na shkruani direkt te <a href="https://wa.me/38343844023">WhatsApp</a>.</p>
+    <p class="note" data-en="Free and with no obligation. We’ll get in touch within 1–2 working days." data-de="Kostenlos und unverbindlich. Wir melden uns innerhalb von ein bis zwei Werktagen.">Pa asnjë detyrim apo pagesë. Do t'ju kontaktojmë brenda 1-2 ditësh pune pas dërgimit të formularit.</p>
+    <p class="error-msg" id="errorMsg" role="alert"><span data-en="We couldn’t send your request. Please try again or contact us on" data-de="Ihre Anfrage konnte nicht gesendet werden. Versuchen Sie es erneut oder schreiben Sie uns über">Diçka shkoi keq — provoni përsëri apo na shkruani direkt te</span> <a href="https://wa.me/38343844023">WhatsApp</a>.</p>
   </form>
 
 </div>
@@ -437,6 +449,44 @@
   const progressRail = document.getElementById('progressRail');
   const prFill = document.getElementById('prFill');
   const prValue = document.getElementById('prValue');
+
+  const language = document.getElementById('language');
+  const translations = Array.from(document.querySelectorAll('[data-en]'), el => {
+    const property = el === language ? 'ariaLabel' : el.hasAttribute('placeholder') ? 'placeholder'
+      : el.matches('meta') ? 'content' : 'textContent';
+    return { el, property, sq: el[property] };
+  });
+
+  function applyLanguage(lang) {
+    language.value = lang;
+    document.documentElement.lang = lang;
+    for (const { el, property, sq } of translations) {
+      el[property] = lang === 'sq' ? sq : el.dataset[lang];
+    }
+    document.querySelector('.brand').href = { sq: 'index.html', en: 'index.html?lang=en', de: 'de.html' }[lang];
+    document.querySelectorAll('input').forEach(el => el.setCustomValidity(''));
+  }
+
+  const url = new URL(location.href);
+  const requested = url.searchParams.get('lang');
+  applyLanguage(['en', 'de'].includes(requested) ? requested : 'sq');
+  language.addEventListener('change', () => {
+    applyLanguage(language.value);
+    url.searchParams.set('lang', language.value);
+    history.replaceState(null, '', url);
+  });
+
+  const validation = {
+    sq: { required: 'Plotësojeni këtë fushë.', email: 'Shkruani një adresë të vlefshme emaili.', url: 'Shkruani adresën e plotë të faqes, përfshirë https://.' },
+    en: { required: 'Please fill in this field.', email: 'Enter a valid email address.', url: 'Enter the full website address, including https://.' },
+    de: { required: 'Bitte füllen Sie dieses Feld aus.', email: 'Geben Sie eine gültige E-Mail-Adresse ein.', url: 'Geben Sie die vollständige Webadresse mit https:// ein.' }
+  };
+  form.addEventListener('invalid', event => {
+    const field = event.target;
+    const messages = validation[language.value];
+    field.setCustomValidity(field.validity.valueMissing ? messages.required : messages[field.type] || '');
+  }, true);
+  form.addEventListener('input', event => event.target.setCustomValidity(''));
 
   // progress readout: weighs required text fields fully, and each radio/checkbox
   // group as filled the moment any option in it is picked — so ticking one box
@@ -468,6 +518,8 @@
     e.preventDefault();
     errorMsg.classList.remove('show');
     submitBtn.disabled = true;
+    language.disabled = true;
+    const label = submitLabel.textContent;
     submitLabel.innerHTML = '<span class="btn-pulse"><span></span><span></span><span></span></span>';
 
     const data = new FormData(form);
@@ -485,12 +537,14 @@
       } else {
         errorMsg.classList.add('show');
         submitBtn.disabled = false;
-        submitLabel.textContent = 'Merrni një demo falas';
+        submitLabel.textContent = label;
       }
     } catch (err) {
       errorMsg.classList.add('show');
       submitBtn.disabled = false;
-      submitLabel.textContent = 'Merrni një demo falas';
+      submitLabel.textContent = label;
+    } finally {
+      language.disabled = false;
     }
   });
 </script>
