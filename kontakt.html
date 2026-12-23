@@ -38,11 +38,11 @@
 </script>
 <title>Kontakt | Programerat</title>
 <meta name="description" content="Kontaktoni Programerat për website, dyqan online ose sistem të personalizuar për biznesin tuaj.">
-<link rel="canonical" href="https://programerat.com/kontakt.html">
+<link rel="canonical" href="https://programerat.com/kontakt">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Programerat">
-<meta property="og:url" content="https://programerat.com/kontakt.html">
+<meta property="og:url" content="https://programerat.com/kontakt">
 <meta property="og:title" content="Kontakt | Programerat">
 <meta property="og:description" content="Kontaktoni Programerat për website, dyqan online ose sistem të personalizuar për biznesin tuaj.">
 <meta property="og:image" content="https://programerat.com/assets/og-image.png">
@@ -592,7 +592,7 @@
     font-family: var(--display); font-size: 11.5px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color: var(--blue-mid);
     margin-bottom: 14px; display:block;
   }
-  h2{
+  h2, h1.page-title{
     font-family: var(--display); font-weight:700; font-size: clamp(1.7rem, 3.2vw, 2.5rem); letter-spacing:-0.01em; margin-bottom:16px; line-height:1.15;
   }
   .section-head p{ color: var(--text-dim); font-size: 16.5px; }
@@ -795,7 +795,7 @@
     content:""; position:absolute; width:340px; height:340px; border-radius:50%;
     background: radial-gradient(circle, var(--glow), transparent 70%); top:-140px; right:-100px; filter: blur(10px);
   }
-  .contact-panel h2{ margin-bottom:14px; }
+  .contact-panel h2, .contact-panel h1{ margin-bottom:14px; }
   .contact-panel p{ color: var(--text-dim); margin-bottom: 28px; font-size:15.5px; }
 
   form.contact-form{ display:flex; flex-direction:column; gap:12px; position:relative; z-index:1; }
@@ -1334,7 +1334,7 @@
       <div class="contact-panel reveal">
         <div>
           <span class="kicker"><span x-show="lang==='sq'">Kontakt</span><span x-show="lang==='en'" x-cloak>Contact</span><span x-show="lang==='de'" x-cloak>Kontakt</span></span>
-          <h2><span x-show="lang==='sq'">Gati të digjitalizoni biznesin tuaj?</span><span x-show="lang==='en'" x-cloak>Ready to take your business digital?</span><span x-show="lang==='de'" x-cloak>Bereit, Ihr Unternehmen digital zu machen?</span></h2>
+          <h1 class="page-title"><span x-show="lang==='sq'">Gati të digjitalizoni biznesin tuaj?</span><span x-show="lang==='en'" x-cloak>Ready to take your business digital?</span><span x-show="lang==='de'" x-cloak>Bereit, Ihr Unternehmen digital zu machen?</span></h1>
           <p><span x-show="lang==='sq'">Na shkruani pak fjalë për biznesin tuaj — përgjigjemi brenda 24 orëve.</span><span x-show="lang==='en'" x-cloak>Tell us a bit about your business — we'll reply within 24 hours.</span><span x-show="lang==='de'" x-cloak>Erzählen Sie uns kurz von Ihrem Unternehmen — wir antworten innerhalb von 24 Stunden.</span></p>
 
           <div class="contact-direct">

@@ -38,11 +38,11 @@
 </script>
 <title>Punët Tona | Website të Ndërtuara nga Programerat</title>
 <meta name="description" content="Shiko disa nga website-et dhe projektet reale që Programerat ka ndërtuar për biznese lokale.">
-<link rel="canonical" href="https://programerat.com/punet.html">
+<link rel="canonical" href="https://programerat.com/punet">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Programerat">
-<meta property="og:url" content="https://programerat.com/punet.html">
+<meta property="og:url" content="https://programerat.com/punet">
 <meta property="og:title" content="Punët Tona | Website të Ndërtuara nga Programerat">
 <meta property="og:description" content="Shiko disa nga website-et dhe projektet reale që Programerat ka ndërtuar për biznese lokale.">
 <meta property="og:image" content="https://programerat.com/assets/og-image.png">
@@ -592,7 +592,7 @@
     font-family: var(--display); font-size: 11.5px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color: var(--blue-mid);
     margin-bottom: 14px; display:block;
   }
-  h2{
+  h2, h1.page-title{
     font-family: var(--display); font-weight:700; font-size: clamp(1.7rem, 3.2vw, 2.5rem); letter-spacing:-0.01em; margin-bottom:16px; line-height:1.15;
   }
   .section-head p{ color: var(--text-dim); font-size: 16.5px; }
@@ -795,7 +795,7 @@
     content:""; position:absolute; width:340px; height:340px; border-radius:50%;
     background: radial-gradient(circle, var(--glow), transparent 70%); top:-140px; right:-100px; filter: blur(10px);
   }
-  .contact-panel h2{ margin-bottom:14px; }
+  .contact-panel h2, .contact-panel h1{ margin-bottom:14px; }
   .contact-panel p{ color: var(--text-dim); margin-bottom: 28px; font-size:15.5px; }
 
   form.contact-form{ display:flex; flex-direction:column; gap:12px; position:relative; z-index:1; }
@@ -1348,7 +1348,7 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="kicker"><span x-show="lang==='sq'">Punët tona</span><span x-show="lang==='en'" x-cloak>Our work</span><span x-show="lang==='de'" x-cloak>Unsere Arbeiten</span></span>
-        <h2><span x-show="lang==='sq'">Disa nga faqet që kemi ndërtuar.</span><span x-show="lang==='en'" x-cloak>Some of the sites we've built.</span><span x-show="lang==='de'" x-cloak>Einige der Websites, die wir gebaut haben.</span></h2>
+        <h1 class="page-title"><span x-show="lang==='sq'">Disa nga faqet që kemi ndërtuar.</span><span x-show="lang==='en'" x-cloak>Some of the sites we've built.</span><span x-show="lang==='de'" x-cloak>Einige der Websites, die wir gebaut haben.</span></h1>
         <p><span x-show="lang==='sq'">Projekte reale, për klientë realë.</span><span x-show="lang==='en'" x-cloak>Real projects, for real clients.</span><span x-show="lang==='de'" x-cloak>Echte Projekte, für echte Kunden.</span></p>
       </div>
 
